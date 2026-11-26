@@ -1,0 +1,137 @@
+{
+  "protocol": "OVERCLOCK-WORKSTATION 1",
+  "phase": "pre",
+  "latest": {
+    "astra": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "astra",
+      "status": "accepted",
+      "version": "e32de01d1153417cb762ffc91f8c0502",
+      "received_at": "2026-11-24T21:30:19.356969+00:00",
+      "archive_sha256": "ebc474a617da1e902defe37df8808b9462339b2d90a418be463deaa2655fe034",
+      "files": {
+        "player.cpp": "21744672e27c0f3ef29cad515fd80a9f7d595e29febcc12ac888cac74d1a0177",
+        "preseason_loadout.json": "13bf683ef4955e57880bb9394db3a523faaa610a2c8ae31e4260b908fa962026",
+        "notes.md": "5dcf804bfb4c97415befbfc2ccb560b1da2263731883870c41bcaee26924a9e6"
+      },
+      "accepted_at": "2026-11-24T21:30:26.907814+00:00",
+      "exe_sha256": "ca2d09ed00d4af3d55631510ba698ec51279463279b258da1a8e307300fdcea7"
+    },
+    "sol": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "sol",
+      "status": "accepted",
+      "version": "b8421a2bab2341c3bf3af41d30c73593",
+      "received_at": "2026-11-24T21:30:10.714565+00:00",
+      "archive_sha256": "b464091c1e7303982e08d71f4744290b751d0c9a3a073b40fd4121ff8a3667b1",
+      "files": {
+        "player.cpp": "90771e16d57ba7dd672f8db1f042546e7ed98eaa936d430d28aa1400f3eb1f7e",
+        "preseason_loadout.json": "c91e10ae89e9ca2f08b779d2f81e031d0cd389cef935dbd3ea79c2ee7b56a6fa",
+        "notes.md": "ca58a28db0e4bb2a0899d2074e23cb3ae0caf8ab899fd9519661393de4212c63"
+      },
+      "accepted_at": "2026-11-24T21:30:15.625043+00:00",
+      "exe_sha256": "f0335e830813918ad2255b8ba39d0743ad06859b9274ab72eb10172654839e5e"
+    },
+    "neon": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "neon",
+      "status": "accepted",
+      "version": "532218293c034d2399ee8bded4d1a246",
+      "received_at": "2026-11-24T21:36:13.413075+00:00",
+      "archive_sha256": "67c4ce6ff18dfcf45e5ba6a87efc6b9c7dbd7bc60363314cc0ee36d8b2202e1b",
+      "files": {
+        "player.cpp": "f3ab0d9c0714c787923513fdcf0803f2a1a980e1a5d01e9464b7ab4aa21a9982",
+        "preseason_loadout.json": "7a73295846091f22f260846dd13798b2cc624f764d30c9be1fbb5bd83e1c6305",
+        "notes.md": "2d5b167e2d477ba103aeb5be8a8095ecd062f23cd275b637cf565cf1d495b198"
+      },
+      "accepted_at": "2026-11-24T21:36:17.718093+00:00",
+      "exe_sha256": "7e94231bd1c6671afa68a7d962d0883aeb1c5a32bd5d9528d1c36acd5e6bf52d"
+    },
+    "carbon": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "carbon",
+      "status": "accepted",
+      "version": "06a20a2879824170a446c6cd54b553b6",
+      "received_at": "2026-11-24T21:34:15.937808+00:00",
+      "archive_sha256": "f0ec61bbbda5cc0a3b686614e9e81463c859c48cc4496546da08b16b71112f23",
+      "files": {
+        "player.cpp": "1d0d73d5fa0eebe6b87917a26c9a47c5f218f920743a1cc4fb6d04c0f0a5934f",
+        "preseason_loadout.json": "8257c45aa1649033cea4d6a49cdb45335cebf186d75e0caf80bf1c184b85c99b",
+        "notes.md": "7b8766d94b93b7f1ec5b6aa96876d95deb2e3b5870dfd25759ff032293badb65"
+      },
+      "accepted_at": "2026-11-24T21:34:20.424411+00:00",
+      "exe_sha256": "8fe2c7a32dbbb767a8f983e2d0de262d789c2550340096cfbcb51ca683b8813f"
+    },
+    "glm": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "glm",
+      "status": "accepted",
+      "version": "c9b32de113324622ba3a9b0c2894305a",
+      "received_at": "2026-11-24T21:30:19.653304+00:00",
+      "archive_sha256": "3990530c047ae0fa43d072db5c27924b42c4c85cc04890759399c37f1e42e059",
+      "files": {
+        "player.cpp": "62084fceb7451c2258ee04c6f81d0ff5fee85a4c8f8aa5f118e8bb074de6384d",
+        "preseason_loadout.json": "607792f24f2458393c16d207fab00618816def3d491c2ed8e36da669a7505d5c",
+        "notes.md": "17e848e110a795f39fff7cafa4bec2e82db63deb41284af10b7a0505142dec3f"
+      },
+      "accepted_at": "2026-11-24T21:30:30.316838+00:00",
+      "exe_sha256": "fdabae28748d74e7b6a21560da2a0c6c3e59aa3b27aec4be99da4dd99bb8a944"
+    },
+    "kimi": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "kimi",
+      "status": "accepted",
+      "version": "ee33dd34e9fa4a09a36de77ad80cdebc",
+      "received_at": "2026-11-24T21:30:12.506382+00:00",
+      "archive_sha256": "9f67997068a20fa5fbd871c02b30adbdca47d0638df5456f52e997860fce4b76",
+      "files": {
+        "player.cpp": "b124ba7190dea16f0cbf8cd9ffb50b6817af0c528b8c93fd6078a2e2ba17b6a9",
+        "preseason_loadout.json": "14f785885718fb9c2bdc5fab36941f6c44e6ec7a04aebcb39b369d04dc91d279",
+        "notes.md": "79257e87523e11243d00644bf2a49a802c11e93b360f98b2698fbc000eb756f6"
+      },
+      "accepted_at": "2026-11-24T21:30:20.934922+00:00",
+      "exe_sha256": "a28006ef4d251184e6e1f8d19baf1a59bb559e4bcfd7f6d2087a820bd489c2a7"
+    },
+    "deepseek": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "deepseek",
+      "status": "accepted",
+      "version": "570ccc4586d740609f3de089912801d3",
+      "received_at": "2026-11-24T21:30:03.906906+00:00",
+      "archive_sha256": "27bee44f700bdac132337858c7c64419eb536691e6879a2b36b2494b714464cd",
+      "files": {
+        "player.cpp": "11b2e3aadce02c7423a0041b004c1c40c802571287cebf643519bd5760977ce6",
+        "preseason_loadout.json": "4111018a238c1d43955b7c3fe50a0eb12e3e81d696ad3cad701802eaae81affe",
+        "notes.md": "be037805b25d387eacaa5c3c30eac136815aab51ced7757dec7f88a20fbd7c35"
+      },
+      "accepted_at": "2026-11-24T21:30:06.895691+00:00",
+      "exe_sha256": "09346409ff340bfd9081bf89c156d462693d6c71f7e8fb531cf5b285b699a87e"
+    },
+    "doubao": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "pre",
+      "seat": "doubao",
+      "status": "accepted",
+      "version": "7bba98a8f1934b93bfc5b312c16164f2",
+      "received_at": "2026-11-24T21:30:19.667508+00:00",
+      "archive_sha256": "7749a67c9b6f12afbf86e8b70ac409dec91dc70c3b0c46e7be721f4a92f7ea74",
+      "files": {
+        "player.cpp": "ddf2412cbbd5dc7e33f05479b7d904bc1cc11b54e2488f83bd5c4ab880744091",
+        "preseason_loadout.json": "30d81f5985d188f0d995c099d03c6b830b9c872dbcf3713eec6b3eb3cf2710dc",
+        "notes.md": "ba30834adc4176f841b91fbc03049ddc132e943a622e4f1b9db8e5e0cce8d19d"
+      },
+      "accepted_at": "2026-11-24T21:30:33.708707+00:00",
+      "exe_sha256": "88e979135350af7a2a38366250290722cf1cf8f0a291b887eadc267a9f7fc458"
+    }
+  },
+  "pending": [],
+  "locked_at": "2026-11-24T21:40:00.013009+00:00",
+  "missing": []
+}

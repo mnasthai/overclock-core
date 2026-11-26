@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "season_id": "overclock-core-s01",
+  "seed_base": 1469342512,
+  "max_steps": 1200,
+  "lock_sha256": "7e7f47a795615361bf83c021bf2d918898e163799b619aece95ccf5ae5094a4c",
+  "exe_sha256": {
+    "astra": "ca2d09ed00d4af3d55631510ba698ec51279463279b258da1a8e307300fdcea7",
+    "sol": "f0335e830813918ad2255b8ba39d0743ad06859b9274ab72eb10172654839e5e",
+    "neon": "7e94231bd1c6671afa68a7d962d0883aeb1c5a32bd5d9528d1c36acd5e6bf52d",
+    "carbon": "8fe2c7a32dbbb767a8f983e2d0de262d789c2550340096cfbcb51ca683b8813f",
+    "glm": "fdabae28748d74e7b6a21560da2a0c6c3e59aa3b27aec4be99da4dd99bb8a944",
+    "kimi": "a28006ef4d251184e6e1f8d19baf1a59bb559e4bcfd7f6d2087a820bd489c2a7",
+    "deepseek": "09346409ff340bfd9081bf89c156d462693d6c71f7e8fb531cf5b285b699a87e",
+    "doubao": "88e979135350af7a2a38366250290722cf1cf8f0a291b887eadc267a9f7fc458"
+  },
+  "referee_sha256": "c04a596a4d6b8d1b429daaad36bea7e9c3be797388e2b482faaf3b2c5a7b25d5",
+  "maps": {
+    "arena_01_deck": "26393864e21f82316b5dd403266188e195b73479797132e6f8273e3073dcf382",
+    "arena_02_abyss_deck": "29924e8a6013e9424fb0e9a8e2a00dd1a738dacc29a9508b95e8019da53b5fe8",
+    "arena_03_radar_fog": "82883b016ef1d57931fb0a7ff25db122edbda0b31a3dd9adcdd6aae798811a0f",
+    "arena_04_broken_ring": "3236a6645ad833fb7b989b155000a193f600e66cdb6379a5c3dc879e338c9daf",
+    "arena_05_cross_bunker": "33db519896ed537bd38e995c8ad274c8584fe207ab326be9a528743a632214b3"
+  },
+  "seats": [
+    "astra",
+    "sol",
+    "neon",
+    "carbon",
+    "glm",
+    "kimi",
+    "deepseek",
+    "doubao"
+  ]
+}

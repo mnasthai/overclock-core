@@ -1,0 +1,137 @@
+{
+  "protocol": "OVERCLOCK-WORKSTATION 1",
+  "phase": "mid",
+  "latest": {
+    "astra": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "astra",
+      "status": "accepted",
+      "version": "78287c455f4b441fa37f8176a52e7a2e",
+      "received_at": "2026-11-24T22:30:12.352932+00:00",
+      "archive_sha256": "220ddf6af1140d9a3492728a611da5d685d2ca8527d38360d008fb5398897c09",
+      "files": {
+        "bot_half2.cpp": "457ef6f30048f2d38d9107b1f790f63497f41cb70cdce95f63788e2a5e0d8697",
+        "armory_submission.json": "01b1a64542815b20493a87de5f9bb002789486796a80da250367ac6b1521c070",
+        "midgame_notes.md": "d7290a74de0630e64f0dcf144c2ae8ca54fa5234adf7ce3387f844953244b2f8"
+      },
+      "accepted_at": "2026-11-24T22:30:20.627663+00:00",
+      "exe_sha256": "ac36184907024c97c77555ee278e8cfeb1220b02671f6c9adc35de28ee8fc877"
+    },
+    "sol": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "sol",
+      "status": "accepted",
+      "version": "34cc7da993a542b4b700868b21d94afe",
+      "received_at": "2026-11-24T22:30:14.136745+00:00",
+      "archive_sha256": "15e720d86ceab27a5c08601c4734afc442719e6e22d41ec4ab532d43190dc502",
+      "files": {
+        "bot_half2.cpp": "73192fa457f9d0956c34937cb4ad82d993a7d4d93aa49367066300eedb12b2ea",
+        "armory_submission.json": "23704f70c071e42ecd86715dc05a32fe20e1064cc75ec7a87a3bd87b869a6aa0",
+        "midgame_notes.md": "be17c7818386a68e8af7a222ef7f668b80b77cc23bd3a4fb0f6fee548e74d130"
+      },
+      "accepted_at": "2026-11-24T22:30:25.267899+00:00",
+      "exe_sha256": "c54f8bf373b07d2692c2413dc1dfabdbd36096bdbed6dcac3ce66594d408f8c2"
+    },
+    "neon": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "neon",
+      "status": "accepted",
+      "version": "93690ad50b174799a4bfa8ce0dc75e3c",
+      "received_at": "2026-11-24T22:30:57.944960+00:00",
+      "archive_sha256": "29db39dc7d2b9c6384192e92de9d9a4d03165af3e241c796229b9337f6b35a0d",
+      "files": {
+        "bot_half2.cpp": "2ba8262b7d09fd607666e8ae50332f98215fc1b3fcd5d8dc44e27293a051e773",
+        "armory_submission.json": "570abcc887eb9ae1630fabf31fb47864ad3aff68ff1d317e1510026e5452d26e",
+        "midgame_notes.md": "1a4cad139794ae8da0494a34c09bf31749e10cdabec86cc66abebcd1a5c3b395"
+      },
+      "accepted_at": "2026-11-24T22:31:03.287927+00:00",
+      "exe_sha256": "01a3c0b1905d28a55750f3875cdb50e359f68846121095336e12e486b93a7f4a"
+    },
+    "carbon": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "carbon",
+      "status": "accepted",
+      "version": "1a1e210c504e4abba26f4493ce46d38a",
+      "received_at": "2026-11-24T22:31:07.507103+00:00",
+      "archive_sha256": "247c4359c210c84c3fb831bd50c8dff82f90a56b0d0301ab49c799ef0065e9ac",
+      "files": {
+        "bot_half2.cpp": "3d5c06af6403f6150a0229f14395acf92957b46b62478ae11dd2f4a29b7de75d",
+        "armory_submission.json": "d2cc2f18073feda0f5342df00f364c96a577dbf4fa8396c243b405edb61f8a9a",
+        "midgame_notes.md": "42cc9ff043431d3443819b104aa1a4904740dcd53ee389882c87e6284e37d530"
+      },
+      "accepted_at": "2026-11-24T22:31:11.930688+00:00",
+      "exe_sha256": "00b81c123c4620fa6651e5093b6b7df41f38d521e2b2e922231177473c858965"
+    },
+    "glm": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "glm",
+      "status": "accepted",
+      "version": "14f3a2c7e0b9482ba2ae89bd6f78f8bb",
+      "received_at": "2026-11-24T22:30:01.469210+00:00",
+      "archive_sha256": "51dfc2cc02d077df570671509a8b64253d69ef07932e8a87c35da9b43592eb8a",
+      "files": {
+        "bot_half2.cpp": "39a6677a5b5554cac4ef559b1d83c871a3ac543d97395f07d0ee07942476cc31",
+        "armory_submission.json": "4ccc142a4ec91788eb032a0fb1a54de57a35cfc025895c58524ff5c910ddbd76",
+        "midgame_notes.md": "88841498a7735798f8249684b572260408aa5204c0c2c160e7996bb53d5a19fa"
+      },
+      "accepted_at": "2026-11-24T22:30:04.239848+00:00",
+      "exe_sha256": "c77f50ce5029e11aece53bbacc47c8ef95e906fcda6668fcdc09ef47fe4568ad"
+    },
+    "kimi": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "kimi",
+      "status": "accepted",
+      "version": "14f721d330084c959815688206f1d61d",
+      "received_at": "2026-11-24T22:32:11.401979+00:00",
+      "archive_sha256": "6b6f1224e6c6ce7abe44208ba8c1680239a4acc7a0ffc109daefc46c6752be04",
+      "files": {
+        "bot_half2.cpp": "4827fd2d153d0f10574cb51924ffd99cee44027ef8859b60a3d6f61d9ff4cead",
+        "armory_submission.json": "d042b46832809632a5a5e6df10c87b50c9f773220882b17c434357bb4bc09f75",
+        "midgame_notes.md": "4896ffb08f5f399dbde0ea20042e9ea34f62c553a808b0c8cba560d53bc47407"
+      },
+      "accepted_at": "2026-11-24T22:32:15.098026+00:00",
+      "exe_sha256": "cb681eeed45bbb9fbc274e87757f3bdbbe63678f6e3895a2f91f9eb8fc16c8e7"
+    },
+    "deepseek": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "deepseek",
+      "status": "accepted",
+      "version": "45831ca10a8542bcb09ce22bf681a071",
+      "received_at": "2026-11-24T22:30:02.504997+00:00",
+      "archive_sha256": "22290fe651d9e8692dca8fb363bced5e8cfadd93bc097bf66ff6206b4c4774ab",
+      "files": {
+        "bot_half2.cpp": "7062ea1bec542d3370d9ec8b9e8f02ec8ff295daba2b85341ef551e7df64143b",
+        "armory_submission.json": "cf124fe3da22d7d8757a4228f14b80e4f895b543cce8fca5d8b9bf7ce4f24f0f",
+        "midgame_notes.md": "88886aea89a3149118ebfc00a629e4413b1e8cd5f44685fba85b00276ab57f1e"
+      },
+      "accepted_at": "2026-11-24T22:30:06.973181+00:00",
+      "exe_sha256": "06c00a16dcecc1bfedf158989c03f430e8c28b39abad5e5ff38ae3415df1a184"
+    },
+    "doubao": {
+      "protocol": "OVERCLOCK-WORKSTATION 1",
+      "phase": "mid",
+      "seat": "doubao",
+      "status": "accepted",
+      "version": "cca40cc3b06e4cd1b196b335acc69dda",
+      "received_at": "2026-11-24T22:30:11.827571+00:00",
+      "archive_sha256": "311f7e014e97a8e0a444205f99f54d08d3ea4bc6eda3569c61c110957c1ac371",
+      "files": {
+        "bot_half2.cpp": "086f90e6753fb9f4e96e9c4e5597aaef2da0620276cc60c0867907813078d0b5",
+        "armory_submission.json": "3be9142559c04cc24d0f7f1a2a8f08d28008916fa2ddf8998fcb2a4dc16c4d15",
+        "midgame_notes.md": "cdcac9dd93b097242eec4e907c0de7a0c0a4f47d65283bae6f5a01f3f6e61b7a"
+      },
+      "accepted_at": "2026-11-24T22:30:15.134420+00:00",
+      "exe_sha256": "8d92e9f35cb3537a3a239d65d3fb11b80f5913aa410f1ebf6fe298d43f9743a5"
+    }
+  },
+  "pending": [],
+  "locked_at": "2026-11-24T22:40:00.035350+00:00",
+  "missing": []
+}

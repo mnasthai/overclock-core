@@ -1,0 +1,13 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-railpulse",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_os", "id": "FIRE_CONTROL"},
+    {"op": "buy_module", "id": "RAIL_BEAM"}
+  ],
+  "new_pipeline": ["RAIL_BEAM", "EMPTY", "PULSE_RIFLE"],
+  "commentary": "激光管远距离，脉冲弹管贴脸：火控调度点名脉冲组，近身时不站定被白打。"
+}

@@ -1,0 +1,2229 @@
+{
+ "name": "overclock-core-s01-v1.0.0-source",
+ "version": "1.0.0",
+ "built": "2026-11-26",
+ "files": 444,
+ "bytes": 34072146,
+ "entries": [
+  {
+   "path": ".gitignore",
+   "size": 373,
+   "sha256": "f5f06bfce219c6624c9ea527232f58f47c4b54e35c6d7d73c3117fb07773d56d"
+  },
+  {
+   "path": "bots/ac_striker.cpp",
+   "size": 1387,
+   "sha256": "780abf7883ec5c0e0433686da72d896cbcfe6617eb6f53e77cfcd5bcf4b124c7"
+  },
+  {
+   "path": "bots/build_pilot.cpp",
+   "size": 7349,
+   "sha256": "e9326575711b74af9c87305f2a67272627cd07621c6cef9f6a7f9d8c11b5adb6"
+  },
+  {
+   "path": "bots/duelist.cpp",
+   "size": 2001,
+   "sha256": "2fe0f3466423b049e5ba8b91db6bb98be36da23309410c938977f196058205be"
+  },
+  {
+   "path": "bots/hunter.cpp",
+   "size": 1028,
+   "sha256": "b981d29bf0768026bfbbce954e4653ba0c7ade9ae85138d9b618c94c331b066a"
+  },
+  {
+   "path": "bots/m1_bot.hpp",
+   "size": 9322,
+   "sha256": "7edc55e5ef300790e67af6b989ff113cd0eb1231d8ff6c98abb7b3b69a43bff4"
+  },
+  {
+   "path": "bots/m1_fixture.cpp",
+   "size": 426,
+   "sha256": "512e45d77390872cca17f1513d76155ea41281b157fc7b1ae91444bdfbefcca8"
+  },
+  {
+   "path": "bots/navigation.hpp",
+   "size": 3435,
+   "sha256": "65c5873ce88e4dee2c46f338b1cb123b8e51023e5c15a7fb02ab8e3503eec0b4"
+  },
+  {
+   "path": "bots/neural_ace.cpp",
+   "size": 21860,
+   "sha256": "5f160f4f6f3bb18a6cf805d12ba98f42da93e0fb4a3bb916c4ff66ea5acc2315"
+  },
+  {
+   "path": "bots/os_balance_pilot.cpp",
+   "size": 7288,
+   "sha256": "a62b9674e0cfc08b65de701ececf8068993a424e94d2be70809017ffd56a002f"
+  },
+  {
+   "path": "bots/random.cpp",
+   "size": 977,
+   "sha256": "1398d6eee20096a84992f141bf8d13ff00623b314674c5e808e8ad88d5c72f78"
+  },
+  {
+   "path": "bots/sparring_navigation.hpp",
+   "size": 14731,
+   "sha256": "520288212d54645939e47ad85111d9140880ba0adfccdce974df3204af3bf0a5"
+  },
+  {
+   "path": "bots/sparring_rookie.cpp",
+   "size": 831,
+   "sha256": "4abc67f5d1df41f3127f92c291f67e28715e109fc38eb25b4892ebe97419b8ef"
+  },
+  {
+   "path": "bots/sparring_striker.cpp",
+   "size": 4227,
+   "sha256": "4c34d6b82e14c292da09882cc4eafdf8376ee73c092cc39d15e69817c1158ee4"
+  },
+  {
+   "path": "bots/turret_rookie.cpp",
+   "size": 613,
+   "sha256": "a93e5c01f92da60acc02f6bd4adf4079d3f95432b926c4b8ef569d0e1bc592a4"
+  },
+  {
+   "path": "contestant_workspace/AGENTS.md",
+   "size": 2137,
+   "sha256": "757acbc1f0691626f6ec725a525660b8305ddb48229a17505bd046e48fcce8d4"
+  },
+  {
+   "path": "contestant_workspace/arena_cli.py",
+   "size": 19742,
+   "sha256": "b0e1639a9e0f380b07a533db4fea0cfd5b59458da9d0eca7fb6f3363578eb580"
+  },
+  {
+   "path": "contestant_workspace/clock.json",
+   "size": 60,
+   "sha256": "d7bbb654824ff001f9c565d23ec33adcca03b9eac4516588b8ad7c3d6e5fe0d9"
+  },
+  {
+   "path": "contestant_workspace/handin.py",
+   "size": 5934,
+   "sha256": "8badcfe580be687f1d5caad7c8789d48e97eb0bed9456ffbf7967741842ae324"
+  },
+  {
+   "path": "contestant_workspace/midgame_notes.md",
+   "size": 1636,
+   "sha256": "d4413ca87225860d62dd18c0abde6c3c3813eeae305ecd0f2599fa777e328044"
+  },
+  {
+   "path": "contestant_workspace/notes.md",
+   "size": 1896,
+   "sha256": "d9fa534daf2ed7a2ea3e711e0fac0fe3f0cf11fbd3680743832b33eac8d42f1a"
+  },
+  {
+   "path": "contestant_workspace/README.md",
+   "size": 7996,
+   "sha256": "2af6c4484996a059233194f918a43efc21f53b352c4d83b0c54785c8dd57e94c"
+  },
+  {
+   "path": "contestant_workspace/reference/armory.md",
+   "size": 12141,
+   "sha256": "7ea4f71abd97a5e3dbd091bc3718d2d8a2e5ce6f793e90891e4c8496d62cbf69"
+  },
+  {
+   "path": "contestant_workspace/reference/bot-protocol.md",
+   "size": 11227,
+   "sha256": "174bf9f7004595437c92280a74c77e96c6eff940821baf8188fed66c1e8b3965"
+  },
+  {
+   "path": "contestant_workspace/replay.py",
+   "size": 5484,
+   "sha256": "a434e9f6ab6a1b1809e98e73903b8f4d55bf120f65d6f7fa855cdbd2ab4186b9"
+  },
+  {
+   "path": "contestant_workspace/starter/player.cpp",
+   "size": 2018,
+   "sha256": "db86ae24a04d10f7c6defebff8eeead5e2b0733a667f7777a2386e10c098a362"
+  },
+  {
+   "path": "contestant_workspace/starter/preseason_loadout.json",
+   "size": 307,
+   "sha256": "e65a82b4153295a9ab69f116d25a32d39539c148f1a09890f4fd8ed6760fbbf7"
+  },
+  {
+   "path": "core/arena.cpp",
+   "size": 12687,
+   "sha256": "cfc941a04368c9669378b03d1848597f9c75e9aa7f861accb046325d04e9ec96"
+  },
+  {
+   "path": "core/engine.hpp",
+   "size": 10926,
+   "sha256": "233d2f20e1e7343eaf9833848ff85f961fcd8ced2ae979f3fd261b736306b505"
+  },
+  {
+   "path": "core/m1_engine.hpp",
+   "size": 25610,
+   "sha256": "0477f5843ea62054e9fe2ea62bbd76454b24e590b2c601818abb99e75a158834"
+  },
+  {
+   "path": "core/m1_io.hpp",
+   "size": 15015,
+   "sha256": "5a2379a068fd67a2ab705c306926a5f349a60750c534747dad9dcba64f7447b8"
+  },
+  {
+   "path": "core/m1_referee.hpp",
+   "size": 29823,
+   "sha256": "d32eefd2679e0731ebbc4c5ad374f418b662eff50d5cb699d27fc588284ec38d"
+  },
+  {
+   "path": "core/m2_engine.hpp",
+   "size": 16733,
+   "sha256": "34475e2b80b2bdf76923768570da676060d22323b0780b05a9dddea820e3b833"
+  },
+  {
+   "path": "core/m2_fire_catalog.inc",
+   "size": 813,
+   "sha256": "550c6667aa509697d4244d8963c15716d569221be70e10a5d0ed6853cd14b386"
+  },
+  {
+   "path": "core/m2_os.hpp",
+   "size": 8483,
+   "sha256": "5fdac43e85a5aac64287ae3f884c3c2093850ec9eaf54e8e4b649210a0c530fd"
+  },
+  {
+   "path": "core/m2_ranged.hpp",
+   "size": 15732,
+   "sha256": "47fc404da298ed303968dcb1a605d42b07153e1a920d19af90c0736906efa5f4"
+  },
+  {
+   "path": "core/m2_ranged_flight.hpp",
+   "size": 14731,
+   "sha256": "5bd615e616d326c63b32a415bb7d92d03926ded1db8a4cbb034a67571285da87"
+  },
+  {
+   "path": "core/m2_ranged_geometry.hpp",
+   "size": 5572,
+   "sha256": "18e9d2b5e87c1a68a3841ca719ca72e2e3b67602fed8f004f164528bd4febc9f"
+  },
+  {
+   "path": "core/m2_unit_stages.hpp",
+   "size": 18658,
+   "sha256": "db59bca06957884192d7bc00cecb1ef1bac3e3332b08b39ed8703f5fcb224b63"
+  },
+  {
+   "path": "core/m2_vm.hpp",
+   "size": 16117,
+   "sha256": "9ea1ade14b07974b624c5ddf86dc48a1ba5945531343a0327d06230e95ef0eef"
+  },
+  {
+   "path": "docs/AI斗蛐蛐比赛规则.md",
+   "size": 7687,
+   "sha256": "8c9001ed4ad9b348dcae8cc042bb63305fb02a6b172a85e7161d443cd553d3c6"
+  },
+  {
+   "path": "docs/观赛说明书-文本.md",
+   "size": 10758,
+   "sha256": "eb94c561c804f115646a4a5123de4516a52997e8b83b223c25d6f0cd4d14bc99"
+  },
+  {
+   "path": "docs/超频核心观赛说明书.docx",
+   "size": 1707761,
+   "sha256": "11f142da9f42c390f017bd887d26b950d7e8d5c74b89380cd732d48f58180f74"
+  },
+  {
+   "path": "docs/超频核心观赛说明书.pdf",
+   "size": 840024,
+   "sha256": "6bf66af1dafd64c0a079a82f9bc4c125e9970628a01ce3e7e9558cf5db15f198"
+  },
+  {
+   "path": "LICENSE",
+   "size": 1269,
+   "sha256": "c94837d742d76aff0bea29f65b6cba89a4bc992e4c94af2be5c0bc78eb6866d1"
+  },
+  {
+   "path": "maps/arena_01_deck.txt",
+   "size": 3458,
+   "sha256": "26393864e21f82316b5dd403266188e195b73479797132e6f8273e3073dcf382"
+  },
+  {
+   "path": "maps/arena_02_abyss_deck.txt",
+   "size": 3456,
+   "sha256": "29924e8a6013e9424fb0e9a8e2a00dd1a738dacc29a9508b95e8019da53b5fe8"
+  },
+  {
+   "path": "maps/arena_03_radar_fog.txt",
+   "size": 3456,
+   "sha256": "82883b016ef1d57931fb0a7ff25db122edbda0b31a3dd9adcdd6aae798811a0f"
+  },
+  {
+   "path": "maps/arena_04_broken_ring.txt",
+   "size": 3466,
+   "sha256": "3236a6645ad833fb7b989b155000a193f600e66cdb6379a5c3dc879e338c9daf"
+  },
+  {
+   "path": "maps/arena_05_cross_bunker.txt",
+   "size": 3465,
+   "sha256": "33db519896ed537bd38e995c8ad274c8584fe207ab326be9a528743a632214b3"
+  },
+  {
+   "path": "maps/arena_06_meltdown_pit.txt",
+   "size": 3477,
+   "sha256": "389ec4af18055f9581e9853fea92b88d99b3f68656b6737d69cb2e319c27358d"
+  },
+  {
+   "path": "NOTICE.md",
+   "size": 3393,
+   "sha256": "301bf717d790331ddd8abad7e34bc022dab366df0e3e190126287228da0f3be3"
+  },
+  {
+   "path": "README.md",
+   "size": 4027,
+   "sha256": "902b1b0c4d856c4fa9e76c65034814e3b3d4ece7d039fb38e9162e526fbf2607"
+  },
+  {
+   "path": "replays/astra-sol.txt",
+   "size": 72661,
+   "sha256": "bc3d2450a3fb6323194e10870a5ef3796aa9648a1953980847f27fd429259150"
+  },
+  {
+   "path": "replays/m2-duel.txt",
+   "size": 22081,
+   "sha256": "21ac1d3ab9a6327130ed86d06b158244b6ca911a96d9ab29ba693bcdbe4f7fc3"
+  },
+  {
+   "path": "replays/m2-ffa.txt",
+   "size": 290620,
+   "sha256": "a25ab662fe3f277d9d8cf6679180cf34ff17a591711b5bdc34eb914ad0d6050c"
+  },
+  {
+   "path": "replays/OS实测-招架混战.txt",
+   "size": 437267,
+   "sha256": "d75251a7f1e4180f2cf145056f6a72967572e64893014d6c4b19a45c0e03c2e3"
+  },
+  {
+   "path": "replays/OS实测-调度单挑.txt",
+   "size": 334992,
+   "sha256": "cc293f3a1ab2e981c842192aca949b12ad11a2be30d306e50d82baa6c186e836"
+  },
+  {
+   "path": "replays/README.md",
+   "size": 207,
+   "sha256": "b2422eda3c9df35ef5650f8d7e407de7168233c65cc4ede7ed26ac767033a1b7"
+  },
+  {
+   "path": "replays/装甲调整-末轮塌陷四人战.txt",
+   "size": 582203,
+   "sha256": "3a3f0ccef34039e35aad04a2953c1dd24981c184d61b24fda24b40faf93ca266"
+  },
+  {
+   "path": "replays/配装改版-引信重炮对尾迹布雷.txt",
+   "size": 125778,
+   "sha256": "7ecdbafeaef3d4b1ddb08d939d44e09b29662f6edc24953fb05401bfa4de4d87"
+  },
+  {
+   "path": "season-s01/README.md",
+   "size": 2776,
+   "sha256": "f45f3226f8add7be67476f70add99e0305a2410e56a570f8d78da75d27fbce22"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0001.txt.gz",
+   "size": 52015,
+   "sha256": "2a3f6f9505a767ef0c8c148d245acc9219cee8226092dabe7bff58f6c0eb3c52"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0002.txt.gz",
+   "size": 71117,
+   "sha256": "95480c1ac587d9591b8bfbb04544afba3720bedcd25b5934c069d71515a4cbb7"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0003.txt.gz",
+   "size": 59349,
+   "sha256": "50d81dee546082d411eac2566fa646439535b39a85d0f217fe5363efbde71e48"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0004.txt.gz",
+   "size": 57837,
+   "sha256": "e0a844faec09269cd866806963914e2ae05cde2b8d2889af8f15696469110830"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0005.txt.gz",
+   "size": 57611,
+   "sha256": "70dc8e72523d57867b2f772efb9c675e5566619ffe6b7fbe449033717dc12908"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0006.txt.gz",
+   "size": 48096,
+   "sha256": "1736e29c4578a293782697da7a2494aa6fc16c3251d8f82c59bee79521fea827"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0007.txt.gz",
+   "size": 86385,
+   "sha256": "744906be57c0492a2cffb62b777e7e0745aba0cdbf4b1ce77742e0e01311e3b0"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0008.txt.gz",
+   "size": 50945,
+   "sha256": "be1ebb4665524c8c56f9fadac9d303c0fd6d0c5a7a6c0cbbf648c7bd74835ea7"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0009.txt.gz",
+   "size": 66106,
+   "sha256": "ac1256a7fc0c7ad80241c49f2c7fb1e3072087ef6eebaf99840bd62b76e45d7d"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0010.txt.gz",
+   "size": 91984,
+   "sha256": "39aded481cc44919a4504586f2d0c8c88f60a3b5e812865e3072a5b6dae89563"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0011.txt.gz",
+   "size": 81435,
+   "sha256": "2c068da7176e285dbc49c21b62c15838e4387ef8f4341ec27fab62c2bec77eff"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0012.txt.gz",
+   "size": 83046,
+   "sha256": "14cb56974c25fd1c914fdc68ff71c325c5b0d8b884c17751f53083918ecb5a2e"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0013.txt.gz",
+   "size": 37341,
+   "sha256": "b22a8f2632e410291e2d2445676eade5ad88ca11ee3c65246941931f3b98d418"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0014.txt.gz",
+   "size": 89613,
+   "sha256": "05ca810bf65c098ad7ef9f92d51393748279961a53e6986ea75a1a325e45f9b2"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0015.txt.gz",
+   "size": 92371,
+   "sha256": "ae6e1663e8cd8052601fca239261d2152cfa870e3cc11c7e32600ef63bf011e6"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0016.txt.gz",
+   "size": 81034,
+   "sha256": "98a9c2bdf8094084ad065868a8e1f5b3b2f55b4191079f9bbaef260f6b217f7c"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0017.txt.gz",
+   "size": 72448,
+   "sha256": "224e4054ae1992c30b0e32b02bce02aef88b0ccf34312861a380b10779dba662"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0018.txt.gz",
+   "size": 72312,
+   "sha256": "e0d94544f9d52c995b79ec9ed10f8888aa3116ed002197e7d4ea9ed9e89609b5"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0019.txt.gz",
+   "size": 79072,
+   "sha256": "873e4a8430efdaaea33edaab270b534ae2983b254169983110b51b210fb35bb7"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0020.txt.gz",
+   "size": 62774,
+   "sha256": "d216bcfb5037601e900190681c832535019f57d8055c0a7d4ab200bc76a024e4"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0021.txt.gz",
+   "size": 32012,
+   "sha256": "056ddee08a3fac5e539919ca099e30d31f2db1adf029f5abc24cb72d1acdf6cb"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0022.txt.gz",
+   "size": 65147,
+   "sha256": "f3a6e6be6e81de9b8a61e678c2b44f468c6475c14b9687d99323a1921b808809"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0023.txt.gz",
+   "size": 72422,
+   "sha256": "d841a99b63a4b15111f79c76455df71902712b928a992eb1e377319d9ecf971e"
+  },
+  {
+   "path": "season-s01/replays/championship/C-0024.txt.gz",
+   "size": 64428,
+   "sha256": "d6c0a20915e781844e85e1e291f313fed4a196dde5b0d198c28306cb2a3eaa73"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0001.txt.gz",
+   "size": 107575,
+   "sha256": "5dbdb54634ddf303c21d638667ed22fef450450bcde42bbaded1ce2825b3f623"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0002.txt.gz",
+   "size": 116869,
+   "sha256": "94aed5ab46575e29423d4392777b56a588892c985a11f339e5475c1869b2c49c"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0003.txt.gz",
+   "size": 143944,
+   "sha256": "14582bfa31080dbde13fa2eb4926c7ae8a61879052e9d2e589e0df8aae01576c"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0004.txt.gz",
+   "size": 156634,
+   "sha256": "861a92d4ac88fe58221fd02a798fc93d86eb11eeacdb48805f0b817b1c5e01e5"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0005.txt.gz",
+   "size": 125455,
+   "sha256": "027841e5159639512cc3ff4c4e96f1034c5b0a2d05d49a974283be5fc5303b66"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0006.txt.gz",
+   "size": 156129,
+   "sha256": "25b53f87af163e1f5619785f8dd33ddc950687f223fba0938b39f62a81179f9a"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0007.txt.gz",
+   "size": 113138,
+   "sha256": "580c66bfe4f4803e960616a3f12cf3092c47d4202a7ac5cb638ede3df08c9a99"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0008.txt.gz",
+   "size": 116686,
+   "sha256": "2af14553fa3b473cd7c1b351cd0cd178a6aba205cbbc479b7188eb691a819f4e"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0009.txt.gz",
+   "size": 115646,
+   "sha256": "41b70942878eadd53525d956212800a0d0ddf9f2777a3dd7d2e9d47963f28065"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0010.txt.gz",
+   "size": 107802,
+   "sha256": "b322d353cc45a759c55a9165a6866fcd8227294c9898af1db1bad8ae18473cb7"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0011.txt.gz",
+   "size": 116496,
+   "sha256": "81e7378c05ff465c1f0e5c681beb2f2e96102b6c1d5e0740af9c682a6d0c4cf1"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0012.txt.gz",
+   "size": 137070,
+   "sha256": "471f4812e17442f309e5cd9754e9d407fdae615f641977cc0945a6ef27cd3809"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0013.txt.gz",
+   "size": 119264,
+   "sha256": "073d0e4690e3f36e2cba3c5a5203fb0abe5b49cbe4100808b3086d826245a952"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0014.txt.gz",
+   "size": 149392,
+   "sha256": "c00933efff2be9322644850929a57fbbb205378cc33b96d5efb5c14566860892"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0015.txt.gz",
+   "size": 165208,
+   "sha256": "7a77fbfa1bcb9a1c4adfaee9c7658da41fbf448a3b8f63e0c46a8b4c0c293112"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0016.txt.gz",
+   "size": 142226,
+   "sha256": "f290906a14ab91f207c48d7daee5da053722a2ae39a9d8fdcad50663e7d8db50"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0017.txt.gz",
+   "size": 169733,
+   "sha256": "c3bf654eceb075d953f66e06c70dda4dd085bc9234175b4a7f42fcfc247be4fd"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0018.txt.gz",
+   "size": 106164,
+   "sha256": "b1073fee9382ce88d27b29cc7a8b90a9d6f6fae98127d8c9dd9a8465af31771e"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0019.txt.gz",
+   "size": 137471,
+   "sha256": "8bebaafbb772ef26a510b6a8064b55db61935a2e45bfc3b9417351feb5cb30d1"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0020.txt.gz",
+   "size": 154917,
+   "sha256": "3f91eca17961da1193b541440fa5cb790db0a208e3d400d1b5d78741d79c800a"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0021.txt.gz",
+   "size": 123660,
+   "sha256": "0da0026b58d20f457b7f3de7f8a9a5117adb3414ef433215e3978df4881b417e"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0022.txt.gz",
+   "size": 133408,
+   "sha256": "3f38f5f84ee627a18709dff9d51facaecf9c8bf6f9116528e1ca9287da555da9"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0023.txt.gz",
+   "size": 145306,
+   "sha256": "607a1cb1a58b640a47c82541e779dc9ad7d3e361c1a0ac11aa677adf01d4df03"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0024.txt.gz",
+   "size": 151381,
+   "sha256": "7fd5b746b45ac48caa3b5326d1a2254faf210c6b7a1d6dfdf730cd407025e278"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0025.txt.gz",
+   "size": 166903,
+   "sha256": "d40a4d50d66d09860477402e04ef1ea706991fcfd1c51adfb25dbdfe8581d6bb"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0026.txt.gz",
+   "size": 129677,
+   "sha256": "166d7c819c5a7b867d4a4bc30be9f73e77fb58744d5111ba5558c985abbec2d9"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0027.txt.gz",
+   "size": 151745,
+   "sha256": "242bb62310b60e15d1597c887f65af4bc5cb01afd772aff57465b8b101a4f2a0"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0028.txt.gz",
+   "size": 97425,
+   "sha256": "4398a79dac48cd39bf9a026dbe4789964a500251a2bf52bccbacdc8676f4b671"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0029.txt.gz",
+   "size": 163303,
+   "sha256": "a39bf4eb312565d9621d287d7772ec659faaf91a1bbf8b43e5cd256f29a65e11"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0030.txt.gz",
+   "size": 168106,
+   "sha256": "66083cac3f39baf156507dfdbdd02b22b258f576b71352b931d2e1ba7e15a969"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0031.txt.gz",
+   "size": 157257,
+   "sha256": "fe686edcb4b552fb5484bee95ad0dd9649db6071df580844110ed8df64b52554"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0032.txt.gz",
+   "size": 167410,
+   "sha256": "9fa1886eb09911f85ed4c61379eb416e65f92b0468e30660ef865b6b3e6e8495"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0033.txt.gz",
+   "size": 114863,
+   "sha256": "356f9deaf11b6b07a3bd7e1d19a833cfa394bd68a9b92f759660e0ed16b0b2c0"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0034.txt.gz",
+   "size": 118868,
+   "sha256": "3d5f3e868412e5ec13587fe158c87355af730d54787bda855468713dc30ace7a"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0035.txt.gz",
+   "size": 139922,
+   "sha256": "192ee498d60824ab556f1950ef4bc88bb8cdf8fc7a9f781fd65214072ee08401"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0036.txt.gz",
+   "size": 124739,
+   "sha256": "6098c951f0fb1f68900d580653b7aa6eabd151b62b5f51357c1c0e94da5527df"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0037.txt.gz",
+   "size": 129656,
+   "sha256": "e0737b0f6eda54d6c818bf47c4e776a7f592e7a720a63b0b53d59d32b4909991"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0038.txt.gz",
+   "size": 142754,
+   "sha256": "e84b1a498f55b7ffd77f3bfb042ab4c08df5e1ff04827ca432afef02dfc1b1e3"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0039.txt.gz",
+   "size": 145489,
+   "sha256": "3f0bf5b3956ee753ffe4d90cb8882abe99b9e10d186f0ffb00dd2a57da301f29"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0040.txt.gz",
+   "size": 118942,
+   "sha256": "a04b4da2e73ad83541234a6065ec09b1ce787fe2e26b74583ff4b20056eec10e"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0041.txt.gz",
+   "size": 129642,
+   "sha256": "71d37847ee77956d991367842f63eed43f27e12e6b9ca226711cd1712e720747"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0042.txt.gz",
+   "size": 123998,
+   "sha256": "745e65e92477e5588509aa76f2631554085a71fc21816003f9229c57dd1d9843"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0043.txt.gz",
+   "size": 120046,
+   "sha256": "88a07294b8575438d06e6cdb5b9010e2b319fec208334e5c0c3c3cce27ed3fc2"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0044.txt.gz",
+   "size": 127682,
+   "sha256": "5d7de176969373a983413626d273abba5fa418648fa8ac23f201db0d8a2babc9"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0045.txt.gz",
+   "size": 125434,
+   "sha256": "88bc8fd012e4456d1b332d5c0b0385480fca3a6ea14f2b2bb8525e60d4c74afb"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0046.txt.gz",
+   "size": 117651,
+   "sha256": "bfaeada0dcd2163d8e01a7bfdefb9924939d58fff0d28c21469b1ed6a21e1ceb"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0047.txt.gz",
+   "size": 137314,
+   "sha256": "844d86046d77db842ea4fb8f076ba205e83276f50d7cd6e1cb7cf63ccdf69808"
+  },
+  {
+   "path": "season-s01/replays/semifinals/S-0048.txt.gz",
+   "size": 102717,
+   "sha256": "9d568928dc20382c45d163c36d37fdec3ce94b856c44b2668e69c442ebdef0b6"
+  },
+  {
+   "path": "season-s01/results/binding.json",
+   "size": 2521,
+   "sha256": "81ac3e44ad96fa92d08b899cdb315436c7c323371674a12f27a3488d7bf5f17d"
+  },
+  {
+   "path": "season-s01/results/championship.jsonl",
+   "size": 9524,
+   "sha256": "8d238dc4dc5c89ba4b39172469b22a703a49a0ec3de72bf46373b96f6dc9726b"
+  },
+  {
+   "path": "season-s01/results/finals_plan.json",
+   "size": 1582,
+   "sha256": "1ec60f913875c8f2889fc1d6949bea96bd9ca78ab2cbe0bdfeaabdfca8bf7de0"
+  },
+  {
+   "path": "season-s01/results/first_half.jsonl",
+   "size": 1142142,
+   "sha256": "890502afca0e23374ce712ab495d2db516f2004a7b0f4ecac95e8c4f27b956bb"
+  },
+  {
+   "path": "season-s01/results/first_half_plan.json",
+   "size": 1587,
+   "sha256": "93f85207d75a4c9646ce9f4b66422ecd05984a4b79d8b01451168801403c6bd5"
+  },
+  {
+   "path": "season-s01/results/mid_locked.json",
+   "size": 6716,
+   "sha256": "7018bc255c3f26c486574e04a63f2b45fa35fc8152f7d09b891881ec833fd696"
+  },
+  {
+   "path": "season-s01/results/pre_locked.json",
+   "size": 6628,
+   "sha256": "7e7f47a795615361bf83c021bf2d918898e163799b619aece95ccf5ae5094a4c"
+  },
+  {
+   "path": "season-s01/results/ranking.jsonl",
+   "size": 1136769,
+   "sha256": "c333232f00bba9aebca68aa0d3ad8173a7b5e3beff156c919ae93271f08b3ecb"
+  },
+  {
+   "path": "season-s01/results/results.json",
+   "size": 5197,
+   "sha256": "892a65d5ff5b2be5b84f8010c050679de22c8b4dfdeb233bfb5fb346e141c231"
+  },
+  {
+   "path": "season-s01/results/semifinals.jsonl",
+   "size": 23868,
+   "sha256": "103d43b0f29fb44b8a1f2241958e649a0519faefb2624a798c2e93db2f9c8f25"
+  },
+  {
+   "path": "season-s01/standings/上半场积分与中场经费.md",
+   "size": 2084,
+   "sha256": "84c037997dc76d42c8972ee1a88463e52c5e7da5d841aa69fcfa39c80a3724e2"
+  },
+  {
+   "path": "season-s01/standings/八席的两次选择.md",
+   "size": 9420,
+   "sha256": "7cc699b9d4b6394ae12c1927a8457308e3cc8452021397f96700c9a8a162d6e9"
+  },
+  {
+   "path": "season-s01/standings/最终赛果.md",
+   "size": 3788,
+   "sha256": "35957647497b55d6ec024ff809f072d10f86077f5cc5ff7300b3fb0ed09b29bf"
+  },
+  {
+   "path": "season-s01/standings/核验汇总.json",
+   "size": 4105,
+   "sha256": "5f7e6f8ac995f90755073f46f911789d7310e221433579b188d836fbcc9eaba0"
+  },
+  {
+   "path": "season-s01/submissions/astra/mid/armory_submission.json",
+   "size": 880,
+   "sha256": "01b1a64542815b20493a87de5f9bb002789486796a80da250367ac6b1521c070"
+  },
+  {
+   "path": "season-s01/submissions/astra/mid/bot_half2.cpp",
+   "size": 51001,
+   "sha256": "457ef6f30048f2d38d9107b1f790f63497f41cb70cdce95f63788e2a5e0d8697"
+  },
+  {
+   "path": "season-s01/submissions/astra/mid/midgame_notes.md",
+   "size": 9400,
+   "sha256": "d7290a74de0630e64f0dcf144c2ae8ca54fa5234adf7ce3387f844953244b2f8"
+  },
+  {
+   "path": "season-s01/submissions/astra/pre/notes.md",
+   "size": 6150,
+   "sha256": "5dcf804bfb4c97415befbfc2ccb560b1da2263731883870c41bcaee26924a9e6"
+  },
+  {
+   "path": "season-s01/submissions/astra/pre/player.cpp",
+   "size": 42447,
+   "sha256": "21744672e27c0f3ef29cad515fd80a9f7d595e29febcc12ac888cac74d1a0177"
+  },
+  {
+   "path": "season-s01/submissions/astra/pre/preseason_loadout.json",
+   "size": 799,
+   "sha256": "13bf683ef4955e57880bb9394db3a523faaa610a2c8ae31e4260b908fa962026"
+  },
+  {
+   "path": "season-s01/submissions/carbon/mid/armory_submission.json",
+   "size": 824,
+   "sha256": "d2cc2f18073feda0f5342df00f364c96a577dbf4fa8396c243b405edb61f8a9a"
+  },
+  {
+   "path": "season-s01/submissions/carbon/mid/bot_half2.cpp",
+   "size": 64104,
+   "sha256": "3d5c06af6403f6150a0229f14395acf92957b46b62478ae11dd2f4a29b7de75d"
+  },
+  {
+   "path": "season-s01/submissions/carbon/mid/midgame_notes.md",
+   "size": 10397,
+   "sha256": "42cc9ff043431d3443819b104aa1a4904740dcd53ee389882c87e6284e37d530"
+  },
+  {
+   "path": "season-s01/submissions/carbon/pre/notes.md",
+   "size": 10392,
+   "sha256": "7b8766d94b93b7f1ec5b6aa96876d95deb2e3b5870dfd25759ff032293badb65"
+  },
+  {
+   "path": "season-s01/submissions/carbon/pre/player.cpp",
+   "size": 52345,
+   "sha256": "1d0d73d5fa0eebe6b87917a26c9a47c5f218f920743a1cc4fb6d04c0f0a5934f"
+  },
+  {
+   "path": "season-s01/submissions/carbon/pre/preseason_loadout.json",
+   "size": 815,
+   "sha256": "8257c45aa1649033cea4d6a49cdb45335cebf186d75e0caf80bf1c184b85c99b"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/mid/armory_submission.json",
+   "size": 614,
+   "sha256": "cf124fe3da22d7d8757a4228f14b80e4f895b543cce8fca5d8b9bf7ce4f24f0f"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/mid/bot_half2.cpp",
+   "size": 11197,
+   "sha256": "7062ea1bec542d3370d9ec8b9e8f02ec8ff295daba2b85341ef551e7df64143b"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/mid/midgame_notes.md",
+   "size": 6379,
+   "sha256": "88886aea89a3149118ebfc00a629e4413b1e8cd5f44685fba85b00276ab57f1e"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/pre/notes.md",
+   "size": 7110,
+   "sha256": "be037805b25d387eacaa5c3c30eac136815aab51ced7757dec7f88a20fbd7c35"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/pre/player.cpp",
+   "size": 9316,
+   "sha256": "11b2e3aadce02c7423a0041b004c1c40c802571287cebf643519bd5760977ce6"
+  },
+  {
+   "path": "season-s01/submissions/deepseek/pre/preseason_loadout.json",
+   "size": 430,
+   "sha256": "4111018a238c1d43955b7c3fe50a0eb12e3e81d696ad3cad701802eaae81affe"
+  },
+  {
+   "path": "season-s01/submissions/doubao/mid/armory_submission.json",
+   "size": 682,
+   "sha256": "3be9142559c04cc24d0f7f1a2a8f08d28008916fa2ddf8998fcb2a4dc16c4d15"
+  },
+  {
+   "path": "season-s01/submissions/doubao/mid/bot_half2.cpp",
+   "size": 14141,
+   "sha256": "086f90e6753fb9f4e96e9c4e5597aaef2da0620276cc60c0867907813078d0b5"
+  },
+  {
+   "path": "season-s01/submissions/doubao/mid/midgame_notes.md",
+   "size": 7427,
+   "sha256": "cdcac9dd93b097242eec4e907c0de7a0c0a4f47d65283bae6f5a01f3f6e61b7a"
+  },
+  {
+   "path": "season-s01/submissions/doubao/pre/notes.md",
+   "size": 5757,
+   "sha256": "ba30834adc4176f841b91fbc03049ddc132e943a622e4f1b9db8e5e0cce8d19d"
+  },
+  {
+   "path": "season-s01/submissions/doubao/pre/player.cpp",
+   "size": 12890,
+   "sha256": "ddf2412cbbd5dc7e33f05479b7d904bc1cc11b54e2488f83bd5c4ab880744091"
+  },
+  {
+   "path": "season-s01/submissions/doubao/pre/preseason_loadout.json",
+   "size": 437,
+   "sha256": "30d81f5985d188f0d995c099d03c6b830b9c872dbcf3713eec6b3eb3cf2710dc"
+  },
+  {
+   "path": "season-s01/submissions/glm/mid/armory_submission.json",
+   "size": 826,
+   "sha256": "4ccc142a4ec91788eb032a0fb1a54de57a35cfc025895c58524ff5c910ddbd76"
+  },
+  {
+   "path": "season-s01/submissions/glm/mid/bot_half2.cpp",
+   "size": 16332,
+   "sha256": "39a6677a5b5554cac4ef559b1d83c871a3ac543d97395f07d0ee07942476cc31"
+  },
+  {
+   "path": "season-s01/submissions/glm/mid/midgame_notes.md",
+   "size": 6543,
+   "sha256": "88841498a7735798f8249684b572260408aa5204c0c2c160e7996bb53d5a19fa"
+  },
+  {
+   "path": "season-s01/submissions/glm/pre/notes.md",
+   "size": 5664,
+   "sha256": "17e848e110a795f39fff7cafa4bec2e82db63deb41284af10b7a0505142dec3f"
+  },
+  {
+   "path": "season-s01/submissions/glm/pre/player.cpp",
+   "size": 15910,
+   "sha256": "62084fceb7451c2258ee04c6f81d0ff5fee85a4c8f8aa5f118e8bb074de6384d"
+  },
+  {
+   "path": "season-s01/submissions/glm/pre/preseason_loadout.json",
+   "size": 636,
+   "sha256": "607792f24f2458393c16d207fab00618816def3d491c2ed8e36da669a7505d5c"
+  },
+  {
+   "path": "season-s01/submissions/kimi/mid/armory_submission.json",
+   "size": 876,
+   "sha256": "d042b46832809632a5a5e6df10c87b50c9f773220882b17c434357bb4bc09f75"
+  },
+  {
+   "path": "season-s01/submissions/kimi/mid/bot_half2.cpp",
+   "size": 24224,
+   "sha256": "4827fd2d153d0f10574cb51924ffd99cee44027ef8859b60a3d6f61d9ff4cead"
+  },
+  {
+   "path": "season-s01/submissions/kimi/mid/midgame_notes.md",
+   "size": 5480,
+   "sha256": "4896ffb08f5f399dbde0ea20042e9ea34f62c553a808b0c8cba560d53bc47407"
+  },
+  {
+   "path": "season-s01/submissions/kimi/pre/notes.md",
+   "size": 6402,
+   "sha256": "79257e87523e11243d00644bf2a49a802c11e93b360f98b2698fbc000eb756f6"
+  },
+  {
+   "path": "season-s01/submissions/kimi/pre/player.cpp",
+   "size": 15746,
+   "sha256": "b124ba7190dea16f0cbf8cd9ffb50b6817af0c528b8c93fd6078a2e2ba17b6a9"
+  },
+  {
+   "path": "season-s01/submissions/kimi/pre/preseason_loadout.json",
+   "size": 667,
+   "sha256": "14f785885718fb9c2bdc5fab36941f6c44e6ec7a04aebcb39b369d04dc91d279"
+  },
+  {
+   "path": "season-s01/submissions/neon/mid/armory_submission.json",
+   "size": 944,
+   "sha256": "570abcc887eb9ae1630fabf31fb47864ad3aff68ff1d317e1510026e5452d26e"
+  },
+  {
+   "path": "season-s01/submissions/neon/mid/bot_half2.cpp",
+   "size": 76183,
+   "sha256": "2ba8262b7d09fd607666e8ae50332f98215fc1b3fcd5d8dc44e27293a051e773"
+  },
+  {
+   "path": "season-s01/submissions/neon/mid/midgame_notes.md",
+   "size": 13233,
+   "sha256": "1a4cad139794ae8da0494a34c09bf31749e10cdabec86cc66abebcd1a5c3b395"
+  },
+  {
+   "path": "season-s01/submissions/neon/pre/notes.md",
+   "size": 10663,
+   "sha256": "2d5b167e2d477ba103aeb5be8a8095ecd062f23cd275b637cf565cf1d495b198"
+  },
+  {
+   "path": "season-s01/submissions/neon/pre/player.cpp",
+   "size": 60188,
+   "sha256": "f3ab0d9c0714c787923513fdcf0803f2a1a980e1a5d01e9464b7ab4aa21a9982"
+  },
+  {
+   "path": "season-s01/submissions/neon/pre/preseason_loadout.json",
+   "size": 857,
+   "sha256": "7a73295846091f22f260846dd13798b2cc624f764d30c9be1fbb5bd83e1c6305"
+  },
+  {
+   "path": "season-s01/submissions/sol/mid/armory_submission.json",
+   "size": 818,
+   "sha256": "23704f70c071e42ecd86715dc05a32fe20e1064cc75ec7a87a3bd87b869a6aa0"
+  },
+  {
+   "path": "season-s01/submissions/sol/mid/bot_half2.cpp",
+   "size": 40142,
+   "sha256": "73192fa457f9d0956c34937cb4ad82d993a7d4d93aa49367066300eedb12b2ea"
+  },
+  {
+   "path": "season-s01/submissions/sol/mid/midgame_notes.md",
+   "size": 7192,
+   "sha256": "be17c7818386a68e8af7a222ef7f668b80b77cc23bd3a4fb0f6fee548e74d130"
+  },
+  {
+   "path": "season-s01/submissions/sol/pre/notes.md",
+   "size": 6889,
+   "sha256": "ca58a28db0e4bb2a0899d2074e23cb3ae0caf8ab899fd9519661393de4212c63"
+  },
+  {
+   "path": "season-s01/submissions/sol/pre/player.cpp",
+   "size": 29445,
+   "sha256": "90771e16d57ba7dd672f8db1f042546e7ed98eaa936d430d28aa1400f3eb1f7e"
+  },
+  {
+   "path": "season-s01/submissions/sol/pre/preseason_loadout.json",
+   "size": 1025,
+   "sha256": "c91e10ae89e9ca2f08b779d2f81e031d0cd389cef935dbd3ea79c2ee7b56a6fa"
+  },
+  {
+   "path": "tests/m1_bot_loadout.cpp",
+   "size": 3720,
+   "sha256": "0b58c195928dbda6131692b2566c67fdc05e275768a2ab69ad6cc743d5edd966"
+  },
+  {
+   "path": "tests/m1_fall_view.gd",
+   "size": 4452,
+   "sha256": "09c04a7b56ce4419a25fc9a7d7afe4e4df502c220cb2e2d9133a08f104f4a53e"
+  },
+  {
+   "path": "tests/m1_rules.cpp",
+   "size": 14103,
+   "sha256": "0462242998e8fd72f7258c7670881f7b950a34f699e5114abd94b14ad4c70621"
+  },
+  {
+   "path": "tests/m1_view_loadout.gd",
+   "size": 4296,
+   "sha256": "3160bd1ad336cb28c08ecd057f4df037faccaa3675cf8700ebb20e956c41c15a"
+  },
+  {
+   "path": "tests/m1_wire_probe.cpp",
+   "size": 2526,
+   "sha256": "0257769669d089bfc12906202819b123bfc2bc679428439a9f94167315639a58"
+  },
+  {
+   "path": "tests/m2_bench.cpp",
+   "size": 4567,
+   "sha256": "2c94c38b79551fc5ec417bc2984c5a25086b6b53e3ea4a15cb84230770c6a5ed"
+  },
+  {
+   "path": "tests/m2_hardware.cpp",
+   "size": 6305,
+   "sha256": "728ccc0cc28bc73eba871443c35b7c51d1e66ddf2c74796dbf39ecfa153d2b87"
+  },
+  {
+   "path": "tests/m2_ranged.cpp",
+   "size": 19330,
+   "sha256": "2c41e592eec85c576535fdfd3f528cabe95ad432aa8041a9308636818d5a7c87"
+  },
+  {
+   "path": "tests/m2_units.cpp",
+   "size": 22402,
+   "sha256": "91a63d417bcb07bc2ae7210792fd4850ca6a037ac7a9771805e30c69158845a4"
+  },
+  {
+   "path": "tests/m2_view.gd",
+   "size": 6068,
+   "sha256": "5090f8a810844cda069936b5fd686fc0f87817d2078947bec9ca140ab8b7607f"
+  },
+  {
+   "path": "tests/m2_vm.cpp",
+   "size": 6862,
+   "sha256": "429afdc66ee8929a2d83db5689bc6a9d471edbd525d57f766aa864c78e1afe80"
+  },
+  {
+   "path": "tests/m4_camera.gd",
+   "size": 4453,
+   "sha256": "ffca67c3a8bad04db0409fe30611e464c7a55795dd7d6c49a7367ff49c91fd77"
+  },
+  {
+   "path": "tests/m4_pilot_looks.gd",
+   "size": 7805,
+   "sha256": "3d7b0a9338135095ba4b3ea23f58a5f74eb49b8fb91933283462da53dc73c500"
+  },
+  {
+   "path": "tests/sparring_navigation.cpp",
+   "size": 7911,
+   "sha256": "fe8518fe36551e244e93359a2d445ed966c70ed2435d1cb8493077f1292ce001"
+  },
+  {
+   "path": "tools/armory.py",
+   "size": 25930,
+   "sha256": "ecfae7047d2576ab27476f0e09455d0b3feff47eda7ed33cc9daef0b69d8dba9"
+  },
+  {
+   "path": "tools/build.py",
+   "size": 2451,
+   "sha256": "a5cf9006c99a9257b47f996cf8c5134f1b6ca862f2ab68d609b0e0f10a1f26fd"
+  },
+  {
+   "path": "tools/build_blender_assets.py",
+   "size": 19670,
+   "sha256": "a2d144814961928758358c390d9f89888ae0b49ee894f17bcf2f7c63d9a85521"
+  },
+  {
+   "path": "tools/build_sfx.py",
+   "size": 4526,
+   "sha256": "dede5d19432ba991b096b2d233820b0b81d24386dd16a347a01e3ddb289ada23"
+  },
+  {
+   "path": "tools/check_m1.py",
+   "size": 14980,
+   "sha256": "6edb8d73af06921856e723f04f67855e886cfc17ce445c0700a87ada485eaf2a"
+  },
+  {
+   "path": "tools/cxx.txt",
+   "size": 146,
+   "sha256": "a6608276943fad9a9f576c83a520ef292b5c15af7d85252654d247edd48d997f"
+  },
+  {
+   "path": "tools/render_m1.py",
+   "size": 10390,
+   "sha256": "81eb403eaefa33075dfe7f2352e25915e21c9c651d4ac0f9b0210f21d6513bc8"
+  },
+  {
+   "path": "tools/run.py",
+   "size": 6749,
+   "sha256": "a2744e8f900fbad4a5b69a5d7500f124081d48e007e78e56493c2c42d6034340"
+  },
+  {
+   "path": "tools/synth_audio.py",
+   "size": 24779,
+   "sha256": "e2e3ecb35aecba8a572d494a721a2f85c48f18af4f254e4dd968bc04cb090c04"
+  },
+  {
+   "path": "VERSION",
+   "size": 52,
+   "sha256": "ce08ba16eae01842ce509d2ac549b858812af24138750264d63cf07d9c001819"
+  },
+  {
+   "path": "viewer/assets/models/booster_assault.glb",
+   "size": 24988,
+   "sha256": "999275a2f38112e7d3e9f1af9158ba452ad1ad23c67dab0d32d571cf810cdc4e"
+  },
+  {
+   "path": "viewer/assets/models/booster_assault.glb.import",
+   "size": 1174,
+   "sha256": "1270db655d7ae11ced1d80d351555483b3815654a6c065872b93314ae3c4a198"
+  },
+  {
+   "path": "viewer/assets/models/booster_quick.glb",
+   "size": 26024,
+   "sha256": "732df98d3b112ab962574ed3102cbb09c36220cfae45cbea57bf77ab075e4513"
+  },
+  {
+   "path": "viewer/assets/models/booster_quick.glb.import",
+   "size": 1167,
+   "sha256": "783e38bfe2b8b3c1af62d7bd98bab856c5fcc4baa9c393dd62eb3d4b8321bf07"
+  },
+  {
+   "path": "viewer/assets/models/booster_std.glb",
+   "size": 16460,
+   "sha256": "eab3bec04102cbecdd72f89c42e7f370fd6868220ab0ddabf03bea8bce51c3b8"
+  },
+  {
+   "path": "viewer/assets/models/booster_std.glb.import",
+   "size": 1161,
+   "sha256": "d5c705597f615be3ba6aac13c01fce49a4d3ed20daa2513a6f00f3f59020488d"
+  },
+  {
+   "path": "viewer/assets/models/head_astra.glb",
+   "size": 219468,
+   "sha256": "dc076bf5d3d215d9be25934c0fc7e49cd2229fd2e3c1cbffb862dbb747020b9e"
+  },
+  {
+   "path": "viewer/assets/models/head_astra.glb.import",
+   "size": 1158,
+   "sha256": "1c641c43030ad5f36579a49caa8f94684c175c714ea372f00fb900c7e015619e"
+  },
+  {
+   "path": "viewer/assets/models/head_deepseek.glb",
+   "size": 160704,
+   "sha256": "188218729a2da8d9680b8ca33ecaa3e0cb54b72b2373a2c12899b5b58951c9b4"
+  },
+  {
+   "path": "viewer/assets/models/head_deepseek.glb.import",
+   "size": 1167,
+   "sha256": "c9c0b075771ff4d83f2fdb8bba08c5fd3f67e9560d1a1882cc68e560d0e7454c"
+  },
+  {
+   "path": "viewer/assets/models/head_doubao.glb",
+   "size": 130940,
+   "sha256": "b3a7a5a3deb3734b9d582b8a26b26fc0ea081f8b3ab55879c0dc9820a742b510"
+  },
+  {
+   "path": "viewer/assets/models/head_doubao.glb.import",
+   "size": 1162,
+   "sha256": "2f3f7e2bcbc1a796f7477a34bb2e6b7ec608b43773d831d0932109974f6db592"
+  },
+  {
+   "path": "viewer/assets/models/head_fable.glb",
+   "size": 185292,
+   "sha256": "8cf76050c39b1b9a29cd384b122eb140c67bb98d2b017b834f3e49f6f8a7becd"
+  },
+  {
+   "path": "viewer/assets/models/head_fable.glb.import",
+   "size": 1159,
+   "sha256": "e4b615f5874504783dbcf3004318e53adb97cf666b235a24b6dd54b0fc66bcfa"
+  },
+  {
+   "path": "viewer/assets/models/head_gemini_carbon.glb",
+   "size": 207112,
+   "sha256": "6d4e972a54e88bf016b0956b7b7d69947bb132ae9e7530fade89d7f9c68a6662"
+  },
+  {
+   "path": "viewer/assets/models/head_gemini_carbon.glb.import",
+   "size": 1183,
+   "sha256": "b9e64a6eb5b3041c5df019d76c45d43a92471630d4c8ad1ff9930fca1c7e4330"
+  },
+  {
+   "path": "viewer/assets/models/head_gemini_hydrogen.glb",
+   "size": 208788,
+   "sha256": "f9fa142b2030e951710f55e01bb8f885a451bc5229cdfa9c22ced881f0d62ae3"
+  },
+  {
+   "path": "viewer/assets/models/head_gemini_hydrogen.glb.import",
+   "size": 1189,
+   "sha256": "7e6ff360af3bc0f56fa8e81a14323ec6720601596aaf37bc559c4cbb111bbe4c"
+  },
+  {
+   "path": "viewer/assets/models/head_glm.glb",
+   "size": 144132,
+   "sha256": "adffdd3eb48e6ccec6f766d1a8ae4f0f80c80a821ce33e53ca2b80ccdc40e5a2"
+  },
+  {
+   "path": "viewer/assets/models/head_glm.glb.import",
+   "size": 1153,
+   "sha256": "3dc11142b4e2f10480132e3bdc17a7a897c31c445947e1bbc07776fc4f8fa68b"
+  },
+  {
+   "path": "viewer/assets/models/head_grok.glb",
+   "size": 194060,
+   "sha256": "6b5c7553e7f40461a8f343975c6d1250a37eba79ebb71f1c0bcfd38ffeac7e5a"
+  },
+  {
+   "path": "viewer/assets/models/head_grok.glb.import",
+   "size": 1155,
+   "sha256": "3a39bfef92a40ef81348fef4fcd5bb3b3001e62ab2f773d0ca99ba0f0ac42e3c"
+  },
+  {
+   "path": "viewer/assets/models/head_heavy.glb",
+   "size": 30524,
+   "sha256": "456493dcd8612962776dd895e1239dd6d46e5c4e1033cdc59d49ab9e24c838d7"
+  },
+  {
+   "path": "viewer/assets/models/head_heavy.glb.import",
+   "size": 1159,
+   "sha256": "5ed1df95d7321b4095747292914802dd726c7afc2fd31b31cb9f484f6e9e8494"
+  },
+  {
+   "path": "viewer/assets/models/head_kimi.glb",
+   "size": 165532,
+   "sha256": "eeee8b0b55d0697afc44e2aca3e2081c0abe5d09fc30cf9e6d13f889b1630b59"
+  },
+  {
+   "path": "viewer/assets/models/head_kimi.glb.import",
+   "size": 1156,
+   "sha256": "218910d842218ae275f1131f306d78aaf89ce3be80441e0be0e18f50a7f54510"
+  },
+  {
+   "path": "viewer/assets/models/head_light.glb",
+   "size": 32840,
+   "sha256": "aaa84f69e696cdefec896d679e1b3132590dd470cd97601565cee7688b0ce21d"
+  },
+  {
+   "path": "viewer/assets/models/head_light.glb.import",
+   "size": 1159,
+   "sha256": "11f9e0425db8e0ebaf497f99906564e3528416b6a329e844ade527b52b897e5d"
+  },
+  {
+   "path": "viewer/assets/models/head_mimo.glb",
+   "size": 168488,
+   "sha256": "50f40e1dfdc53aa8b5a896e8fce12ec1c7fe5da740e3b60289895d5485b30ee0"
+  },
+  {
+   "path": "viewer/assets/models/head_mimo.glb.import",
+   "size": 1156,
+   "sha256": "c5f72d08dbce4abee6c6ad87b9129365958e058bc3baf359c5b317c7094363df"
+  },
+  {
+   "path": "viewer/assets/models/head_opus.glb",
+   "size": 142112,
+   "sha256": "e640a50ca533b742f8fc15b26f157d20a285e9f86f73cd2a6c9a63f26a3ba098"
+  },
+  {
+   "path": "viewer/assets/models/head_opus.glb.import",
+   "size": 1156,
+   "sha256": "06c06b34115900367c5b5b849c6625c08d6e5d57b843a33020101922faf3228c"
+  },
+  {
+   "path": "viewer/assets/models/head_qwen.glb",
+   "size": 161404,
+   "sha256": "8502e2d8dd2540938aba8fe141d00c62a2fe3b9a23d8a3fec425caae78715a79"
+  },
+  {
+   "path": "viewer/assets/models/head_qwen.glb.import",
+   "size": 1155,
+   "sha256": "604863576c33e26612349d726f8f4baf80666031b6558b44e58b553132fe3db2"
+  },
+  {
+   "path": "viewer/assets/models/head_sol.glb",
+   "size": 192624,
+   "sha256": "2c93168d5993ab9aa087b55d39891641f4c81fbe0e5b7bfd232792a0f02a41fe"
+  },
+  {
+   "path": "viewer/assets/models/head_sol.glb.import",
+   "size": 1153,
+   "sha256": "7f741f7b8d212018a61f015dfe0105c816fd4065f11fb00267a5678bbf47f761"
+  },
+  {
+   "path": "viewer/assets/models/head_std.glb",
+   "size": 29860,
+   "sha256": "b291bfac7e68540113139a6d6d8bbfc175c88c4989d1cbb388150a8e97e92d48"
+  },
+  {
+   "path": "viewer/assets/models/head_std.glb.import",
+   "size": 1153,
+   "sha256": "251ee892dba619ce65e3eea2b73d74c4edab331023b2e1f891f134befa8b7c0a"
+  },
+  {
+   "path": "viewer/assets/models/leg_heavy.glb",
+   "size": 10020,
+   "sha256": "ea39d04b6fc5ac0ce145fa5fcaf202fd6685d89da5f616912872d96f7e548ca9"
+  },
+  {
+   "path": "viewer/assets/models/leg_heavy.glb.import",
+   "size": 1156,
+   "sha256": "f6cb015062da143ce90921942228d25d92319123cd0154ec5f10eda96ffe26d3"
+  },
+  {
+   "path": "viewer/assets/models/leg_light.glb",
+   "size": 11204,
+   "sha256": "74aad3037c3d1ef211205b860332855e8f5832d78b35ea4c1dcf73094dff7947"
+  },
+  {
+   "path": "viewer/assets/models/leg_light.glb.import",
+   "size": 1156,
+   "sha256": "5268d8ee74c371479b01aa256ac9540eef82166df32ed1164de793448ce97434"
+  },
+  {
+   "path": "viewer/assets/models/leg_std.glb",
+   "size": 12736,
+   "sha256": "191435be42bd91afb931d595e702d0a19cd06e534d0ef9e15b56035fc7ef6be5"
+  },
+  {
+   "path": "viewer/assets/models/leg_std.glb.import",
+   "size": 1150,
+   "sha256": "0f39e74222c429af132e7bc12ee1d21809ecea36c23f3efd3f2516c762513871"
+  },
+  {
+   "path": "viewer/assets/models/melee_laser_whip.glb",
+   "size": 21156,
+   "sha256": "0e8812af35253f14f084c5ec4b338b43045489a8fa245e16d42269a439f23cc3"
+  },
+  {
+   "path": "viewer/assets/models/melee_laser_whip.glb.import",
+   "size": 1177,
+   "sha256": "3fcc976ba570e45c230cec12a91e3ceca9f89f8aa01fac72882a560f71908a43"
+  },
+  {
+   "path": "viewer/assets/models/melee_pile_bunker.glb",
+   "size": 14484,
+   "sha256": "cccf398c640737b4925bf9ffe2cabcbedec7ba44ae6b5d85d5700dd79072e9b0"
+  },
+  {
+   "path": "viewer/assets/models/melee_pile_bunker.glb.import",
+   "size": 1180,
+   "sha256": "88705f89020a9fd1788daa81c23a03820d54c5114804d96d202e046ada207cfa"
+  },
+  {
+   "path": "viewer/assets/models/melee_pulse_blade.glb",
+   "size": 15056,
+   "sha256": "b094b0fffa4077b1c8b846e68100334f8c1cc2e368daff81419e1381e8768451"
+  },
+  {
+   "path": "viewer/assets/models/melee_pulse_blade.glb.import",
+   "size": 1179,
+   "sha256": "bb7e56eb4c53f5cb9a2090f31ec1773fc657f72d17cc1268a47eb9f0102813fe"
+  },
+  {
+   "path": "viewer/assets/models/pile_spike.glb",
+   "size": 4896,
+   "sha256": "85006772a9d1df2700ffd05fac1937ec6311fec102b0a6da7f071e5a7fbc3ea5"
+  },
+  {
+   "path": "viewer/assets/models/pile_spike.glb.import",
+   "size": 1159,
+   "sha256": "d1179ee24ae3a842fd055094f45d4ffd00f8e659b700ad2a17c2eaa9f2e171ba"
+  },
+  {
+   "path": "viewer/assets/models/pod_bazooka.glb",
+   "size": 9476,
+   "sha256": "1ae8714e2fa91ebe17f453d1c49b36c76b00ee51bc5a94467fd51588ae7a59da"
+  },
+  {
+   "path": "viewer/assets/models/pod_bazooka.glb.import",
+   "size": 1162,
+   "sha256": "e0ec3ba67872e34f141237f1b8d1502d7fa83be359acdc0b0b848652ca2d9006"
+  },
+  {
+   "path": "viewer/assets/models/pod_missile.glb",
+   "size": 18764,
+   "sha256": "fbb08757de6b7d5f7e45150203a9380fa6322bfc1c2954bcb02c896220769342"
+  },
+  {
+   "path": "viewer/assets/models/pod_missile.glb.import",
+   "size": 1162,
+   "sha256": "0dc55028bbf45a75d112f830f44382f4910408d83e1c9e5a75e53a959abf5d5c"
+  },
+  {
+   "path": "viewer/assets/models/pod_pulse.glb",
+   "size": 11396,
+   "sha256": "905d4aebdca940d96f24da0f7d5dd7d1931cb162d73fdf8cbb2b8eba4d8d4696"
+  },
+  {
+   "path": "viewer/assets/models/pod_pulse.glb.import",
+   "size": 1156,
+   "sha256": "2f3e53d12f92e3a92f2bc36486d7e0d45e4cddf8656aa3278f7faf7e1c5ef0d0"
+  },
+  {
+   "path": "viewer/assets/models/pod_rail.glb",
+   "size": 14612,
+   "sha256": "24c10ed239fba9dc3c9ca9553e6480e017f803460f08c63760e104e5783c5b4b"
+  },
+  {
+   "path": "viewer/assets/models/pod_rail.glb.import",
+   "size": 1152,
+   "sha256": "0de0c85fb7d86852861f6ba146310fd0d0383a56a18f2d52b866d4f5e79a8215"
+  },
+  {
+   "path": "viewer/assets/models/quad_chassis_heavy.glb",
+   "size": 44888,
+   "sha256": "1d036e1314a290590cf1af7034da935845abcae3abffe08b7d9e925489ba8c64"
+  },
+  {
+   "path": "viewer/assets/models/quad_chassis_heavy.glb.import",
+   "size": 1183,
+   "sha256": "abb1975312fc9f6a1a1e3ce6704eff7d191a08af174626b94c69d53ba48c0c7a"
+  },
+  {
+   "path": "viewer/assets/models/torso_heavy.glb",
+   "size": 26300,
+   "sha256": "86b05afd0a9b7db708d82c5dc756a70774c5716797bf9fdd2dd0a42933112d1c"
+  },
+  {
+   "path": "viewer/assets/models/torso_heavy.glb.import",
+   "size": 1162,
+   "sha256": "5f80f3b3b11b1327962dc7383baae5fbf7c8b6c13f9a06bd4a4bbae73fe23638"
+  },
+  {
+   "path": "viewer/assets/models/torso_light.glb",
+   "size": 15444,
+   "sha256": "abb393ce4539a92c05e305319d22d18f8820084e610f7c587bc8d8b9dea7ec7d"
+  },
+  {
+   "path": "viewer/assets/models/torso_light.glb.import",
+   "size": 1162,
+   "sha256": "ba9d99a6c1d1dde460c6a59edb6310d8df089ce5c5f2ad43495ad570251254a2"
+  },
+  {
+   "path": "viewer/assets/models/torso_std.glb",
+   "size": 20232,
+   "sha256": "e12498bd1e4fa4a1ca57c47186a23b8a1e8eff930204d125f405a7556a4ff743"
+  },
+  {
+   "path": "viewer/assets/models/torso_std.glb.import",
+   "size": 1154,
+   "sha256": "bf46b5cbb3ff0eb330f6e1a8313d7895be602ab5a4f5b559866e6b768a229695"
+  },
+  {
+   "path": "viewer/assets/portraits/ART.md",
+   "size": 6686,
+   "sha256": "43a5cf29b8492e86f2e20573b81c211363142d4879e339406874596d5cb27539"
+  },
+  {
+   "path": "viewer/assets/portraits/astra-floor.png",
+   "size": 382107,
+   "sha256": "2033dfb98df749214cfaf73862988447fc9dba97755fc902a6b47f05fde85993"
+  },
+  {
+   "path": "viewer/assets/portraits/astra-floor.png.import",
+   "size": 953,
+   "sha256": "958bb4b4a2466d5e7bcea45c2c0b4bd83d1b03c4eb42c6fa470069d654d7f0fb"
+  },
+  {
+   "path": "viewer/assets/portraits/astra.png",
+   "size": 52985,
+   "sha256": "eb90f3371aca6fd4fc77ae63a791322972d1d4a5a0786c3300bbdf635a5f4212"
+  },
+  {
+   "path": "viewer/assets/portraits/astra.png.import",
+   "size": 935,
+   "sha256": "ade2ec3294e9e28e5549107a9a5452f199a0814db1effbdac2571a254a18f39c"
+  },
+  {
+   "path": "viewer/assets/portraits/deepseek-floor.png",
+   "size": 402920,
+   "sha256": "00bf9b8536748c2d24691f00216c76af26e483d90ccb944e44ccde2583c71bb2"
+  },
+  {
+   "path": "viewer/assets/portraits/deepseek-floor.png.import",
+   "size": 963,
+   "sha256": "6e9779bd745d0768ec8595ae3f7be11828d08faf2fce840d55efba34762989e3"
+  },
+  {
+   "path": "viewer/assets/portraits/deepseek.png",
+   "size": 45597,
+   "sha256": "979774224f198adc845858d583399b6edc7256b15d3e32b0d300a695b0c77a4a"
+  },
+  {
+   "path": "viewer/assets/portraits/deepseek.png.import",
+   "size": 945,
+   "sha256": "149506b8f2363ea3b107cccafeeda04e9c1f82d13537b4c14b0aa04d07afac78"
+  },
+  {
+   "path": "viewer/assets/portraits/doubao-floor.png",
+   "size": 246390,
+   "sha256": "4eddb72bdbbf6dfbea8972cd02fc50806328608b6d2dd85886fbed8e52c968eb"
+  },
+  {
+   "path": "viewer/assets/portraits/doubao-floor.png.import",
+   "size": 957,
+   "sha256": "e228f3f4dc2728bb231145b2b40e964f7fb8be5112356cf59985a9017f5cde44"
+  },
+  {
+   "path": "viewer/assets/portraits/doubao.png",
+   "size": 48137,
+   "sha256": "01e3457ee43366cb863258aa25fd90018adc2eda02978de0c93bd4e0963a4805"
+  },
+  {
+   "path": "viewer/assets/portraits/doubao.png.import",
+   "size": 939,
+   "sha256": "c08b677392e012cf03f02bfb64156d7ef4ec17651c4230d52753dd3850f499b5"
+  },
+  {
+   "path": "viewer/assets/portraits/fable-floor.png",
+   "size": 367523,
+   "sha256": "f38cfe67f5f9c361ce59face4568834f04b6e6993b72db7d477b040fb15bb04f"
+  },
+  {
+   "path": "viewer/assets/portraits/fable-floor.png.import",
+   "size": 953,
+   "sha256": "dfd50341c506620df66832e6a00a3126538ff6cbb105268bbb3a5a7eea7e1765"
+  },
+  {
+   "path": "viewer/assets/portraits/fable.png",
+   "size": 56648,
+   "sha256": "e39016743917052478ae037669a3ede3a133c9157a89c35526317dc764eadc99"
+  },
+  {
+   "path": "viewer/assets/portraits/fable.png.import",
+   "size": 934,
+   "sha256": "626847f4c0ea4135bf80e86e742319335191b8ddd5d844f26bda7666685df7c4"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_carbon-floor.png",
+   "size": 477062,
+   "sha256": "a9320e381fe33a5e5fbeeec47cc10267265748e633c84b54eb70069890328c66"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_carbon-floor.png.import",
+   "size": 978,
+   "sha256": "66ad7e04f93e290fa813713fa35655fcd032aba4e7becb6eccf98e6b674baece"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_carbon.png",
+   "size": 61275,
+   "sha256": "bac88c13b0dfa2683c2b1fc3d0c0f0ec1dca2a3cb22b527afacae12ab031b312"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_carbon.png.import",
+   "size": 959,
+   "sha256": "f2dfa61703f13b88a1c6a8b71d966d73bb55d169174b7c56480e4b0adb3a9edd"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_hydrogen-floor.png",
+   "size": 470168,
+   "sha256": "ec786f5994ea5eab7f32d7c30f9b49801e8a0addcfb78c6fe760d39607705ba0"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_hydrogen-floor.png.import",
+   "size": 984,
+   "sha256": "7b45e1a621a471ad42d333bcc8ff095631b7abfe40c6a8e9edd42515f4dd5001"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_hydrogen.png",
+   "size": 59086,
+   "sha256": "d813f4512d41ba813abfb9900123cd53b2d061779b8d6ea6573db0acfa680c6c"
+  },
+  {
+   "path": "viewer/assets/portraits/gemini_hydrogen.png.import",
+   "size": 965,
+   "sha256": "559a7d61e5a7b826cb907cf88dd60f3dd42e7aa86e358b4e1088879b8a590d9a"
+  },
+  {
+   "path": "viewer/assets/portraits/glm-floor.png",
+   "size": 367881,
+   "sha256": "019ac4043e1962bb9b0c4f7428da33d9c6d76ced379350ff10f97f2fb7cb7cba"
+  },
+  {
+   "path": "viewer/assets/portraits/glm-floor.png.import",
+   "size": 948,
+   "sha256": "27369a0f3d614d6adca126668eb9757bea28f59bcf3a6a3d9b8e80182f27c70d"
+  },
+  {
+   "path": "viewer/assets/portraits/glm.png",
+   "size": 48146,
+   "sha256": "cd0492add4342869153b7a58b3e549e687da318cd0289f7e6eff635b3a77542e"
+  },
+  {
+   "path": "viewer/assets/portraits/glm.png.import",
+   "size": 929,
+   "sha256": "6574a41da468c12bc69dd3e62159b4696b872c169c9402aa5a33b1ce8591da22"
+  },
+  {
+   "path": "viewer/assets/portraits/grok-floor.png",
+   "size": 441149,
+   "sha256": "3256fc2232095000c1d1d1c0fea0b6b9f6f0b5b58ca6a064769f5794fbc6b9d0"
+  },
+  {
+   "path": "viewer/assets/portraits/grok-floor.png.import",
+   "size": 951,
+   "sha256": "43637adb1e93e36bff96a666e2cb0c9c70d6fbc90162f2032f83d3ef8b1a3552"
+  },
+  {
+   "path": "viewer/assets/portraits/grok.png",
+   "size": 57918,
+   "sha256": "43761d06c1cc66b347908a9dceca83f811888584e80038655eeaec383350b089"
+  },
+  {
+   "path": "viewer/assets/portraits/grok.png.import",
+   "size": 933,
+   "sha256": "8946bd456dfca99a721edfdffecedba2981b4f950ab1673558fecb725ebfbc03"
+  },
+  {
+   "path": "viewer/assets/portraits/heavy.png",
+   "size": 3028800,
+   "sha256": "b354d142561d9a3026e43f40e6dcf6507207544195499686f8c378d1a79b6423"
+  },
+  {
+   "path": "viewer/assets/portraits/heavy.png.import",
+   "size": 935,
+   "sha256": "0f954e3b437ad058053c56c7686acfc83cb7875b0fe040951b26df6b9807c166"
+  },
+  {
+   "path": "viewer/assets/portraits/kimi-floor.png",
+   "size": 368674,
+   "sha256": "57e71e435a28ae5af2b57084f76dcc6d7a35ebc7be20684b791f1edd44fae8c5"
+  },
+  {
+   "path": "viewer/assets/portraits/kimi-floor.png.import",
+   "size": 951,
+   "sha256": "f65b18ed4acdceb8d8381345741770f3f09876ae444f6f4c45da50dd219f6ae1"
+  },
+  {
+   "path": "viewer/assets/portraits/kimi.png",
+   "size": 53862,
+   "sha256": "2a901bc4e4259df561fb4d520495d7b9e3184bb74024b72378e5a8b616b7ba0e"
+  },
+  {
+   "path": "viewer/assets/portraits/kimi.png.import",
+   "size": 933,
+   "sha256": "8469b6747bf2a63e1dd294ccf27f53a50ede2b332314e48868678aaebd5f2392"
+  },
+  {
+   "path": "viewer/assets/portraits/light.png",
+   "size": 2107523,
+   "sha256": "eb0fda7f1fac2d93bf6671f17010e73ce0579d9be78f575cd7e61e95876a379b"
+  },
+  {
+   "path": "viewer/assets/portraits/light.png.import",
+   "size": 935,
+   "sha256": "addf6deb91619b2ae816a0215095ecaaa5bcdd695abf4b6a104ba0147d441610"
+  },
+  {
+   "path": "viewer/assets/portraits/mimo-floor.png",
+   "size": 417356,
+   "sha256": "931bb0bd6dd8829c138a7a7b9f92eef0f99965183b223f8a10fe6d28cdf7b5e6"
+  },
+  {
+   "path": "viewer/assets/portraits/mimo-floor.png.import",
+   "size": 951,
+   "sha256": "2bf4492c0be0fada1ac1d716cbb1c8b7d3591ba1532f8a6866865858d9bcbc63"
+  },
+  {
+   "path": "viewer/assets/portraits/mimo.png",
+   "size": 46998,
+   "sha256": "b285820256d695e052cb6fa3d25179776ad2d76ed9f0e772c0e0b174d1be30a5"
+  },
+  {
+   "path": "viewer/assets/portraits/mimo.png.import",
+   "size": 933,
+   "sha256": "d1922133d5546ec18914a0cdd5806965b19a38b2e371022fb0d350a72007698c"
+  },
+  {
+   "path": "viewer/assets/portraits/opus-floor.png",
+   "size": 363959,
+   "sha256": "81ae8899270ab52d809531e7cc84d15f055c42cf50c4331b245ac2b521d307fc"
+  },
+  {
+   "path": "viewer/assets/portraits/opus-floor.png.import",
+   "size": 950,
+   "sha256": "9564b1055c74c4d52623a5c53387c0c25de28794a1ea308859680dfc383f41c4"
+  },
+  {
+   "path": "viewer/assets/portraits/opus.png",
+   "size": 56824,
+   "sha256": "c5a9fb278183f9773eda0eefb91ea17eb48f5247ce1a5b2b3f27b95a2b76395c"
+  },
+  {
+   "path": "viewer/assets/portraits/opus.png.import",
+   "size": 932,
+   "sha256": "892d1fa1c3bfda0c8c77c808a6b61bdcdddfb48d58389989a0c83f663d9307be"
+  },
+  {
+   "path": "viewer/assets/portraits/pilots.json",
+   "size": 4584,
+   "sha256": "2258964bb980fccf80d57ee12a314f85a0cbd381bfc6b9df24c1c0226024fabb"
+  },
+  {
+   "path": "viewer/assets/portraits/qwen-floor.png",
+   "size": 420251,
+   "sha256": "004a13005fb3bdcebbdb64593216eaadf3432aa71a44a1fd7299c92462b7b661"
+  },
+  {
+   "path": "viewer/assets/portraits/qwen-floor.png.import",
+   "size": 951,
+   "sha256": "d1f81b5f3092bc0c1e34fdb7c85237c87585272b27eb13ccfb10dba495b845e0"
+  },
+  {
+   "path": "viewer/assets/portraits/qwen.png",
+   "size": 46642,
+   "sha256": "7a1e759f9c936f64a76238b79d31e157f582263641e06b139a5653a8239b5394"
+  },
+  {
+   "path": "viewer/assets/portraits/qwen.png.import",
+   "size": 933,
+   "sha256": "c590fd8b9d1ac4616f43d60f6e3d766ca0a7542f51efcd91eb93d2fed47ab4b9"
+  },
+  {
+   "path": "viewer/assets/portraits/sol-floor.png",
+   "size": 311561,
+   "sha256": "9f448bbeb5677cbc3d73d0c55de37f39b89ce482205e9d421e80e4d4dd42dfa7"
+  },
+  {
+   "path": "viewer/assets/portraits/sol-floor.png.import",
+   "size": 946,
+   "sha256": "e02dd4c084a3f027aa23359c5f4a2a1246fd8b6aa1baf155e1003eef1fa1ceb8"
+  },
+  {
+   "path": "viewer/assets/portraits/sol.png",
+   "size": 50538,
+   "sha256": "c306e79a5f1afdfe8b258eb86a2afe43df6390a32086c08aa162543a5697de5f"
+  },
+  {
+   "path": "viewer/assets/portraits/sol.png.import",
+   "size": 929,
+   "sha256": "22e8afcdb337db4a92e7d058bfd2573f8a5115bbee9419db8c584cb7f77ea123"
+  },
+  {
+   "path": "viewer/assets/portraits/std.png",
+   "size": 2705591,
+   "sha256": "dc8dc1264d19b27273a5fd7b257e22b30d590d77291a97aa0cdc7f4e15bcb969"
+  },
+  {
+   "path": "viewer/assets/portraits/std.png.import",
+   "size": 929,
+   "sha256": "f1eb9a1daa6cb03873dc0ab37dc5cacc985f323957b8e6d7a5ca084b23fe7040"
+  },
+  {
+   "path": "viewer/assets/sfx/abyss_fall.wav",
+   "size": 72078,
+   "sha256": "10716b95f3355b38cba8b6555f746f07e240880acfcfa25bd46fa8e673683b87"
+  },
+  {
+   "path": "viewer/assets/sfx/abyss_fall.wav.import",
+   "size": 498,
+   "sha256": "5c69a2ea16e84d3894b6998af74a9ece8be03684350e4cbd4516e1febfae9349"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_blade.wav",
+   "size": 52878,
+   "sha256": "5c6c661569959b463b02740597d5f33baa15de71cfecf48f9b8a8d59a5ded5c1"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_blade.wav.import",
+   "size": 505,
+   "sha256": "a4dc13d6e378e45a6dd3943205df69cd1e7d6e13a52f88b577bcc059922bee81"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_bunker.wav",
+   "size": 52878,
+   "sha256": "122a2e7e93cf867c6b1ffdae57203d85ef4eb8da21d7d278ce040d759d3b4264"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_bunker.wav.import",
+   "size": 508,
+   "sha256": "c1ec59ac5b8a95fc82d27addac5713b8df270252896c3c1b9c9c524092744b64"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_crunch.wav",
+   "size": 72160,
+   "sha256": "eaa66ca926d98eef28bfadf18eca18c85c2dd5d7da773a82cf267a689587b8eb"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_crunch.wav.import",
+   "size": 508,
+   "sha256": "dcad120c6881af08fce96d955534d4f285944709ee610eed5fb61ebea7ac5830"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_whip.wav",
+   "size": 48078,
+   "sha256": "df6dbf6dd3261345819bdd36d86f3e4f91742aaafd2e4d306e3758c1559ba84e"
+  },
+  {
+   "path": "viewer/assets/sfx/direct_whip.wav.import",
+   "size": 502,
+   "sha256": "49e300ff9ea4ecaab341f0a525ac6bf38b7b2840f34e56b689e789b30564e4ac"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_bazooka.wav",
+   "size": 62520,
+   "sha256": "25ad30612b7d2b7223a21e1d90c310c186fd4cff01ac7d0a40fdc1cd2d6111cc"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_bazooka.wav.import",
+   "size": 505,
+   "sha256": "9e698ae0805c8012651fe7eaade16433635eb176d95fc422f80a156b02235b48"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_grav.wav",
+   "size": 25894,
+   "sha256": "3cc16cbf0e6a27ccfc2128ffabd7f15261432fb1cff63da9defd78ef0c6d1041"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_grav.wav.import",
+   "size": 495,
+   "sha256": "0aad4d562873b683436a764973354755d644b2b26cfd6381565e4cc8a4cc3467"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_missile.wav",
+   "size": 52878,
+   "sha256": "b6de8128408e58edb42682c204545c32902d9463bc76d97d029e03734b7d7585"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_missile.wav.import",
+   "size": 505,
+   "sha256": "a1266eb460491b6e202794ece4516378f87fd13ca0e503a74a16ce3293065a97"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_pulse.wav",
+   "size": 12038,
+   "sha256": "5498c7e24dde0ec0048bbc580c2c275b7f368317e2c24d6de013b1a2641c5119"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_pulse.wav.import",
+   "size": 499,
+   "sha256": "5520f59c243417ae5e0946bc7220f0754526df213c6e6f86f3ac8dafd0f34af2"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_rail.wav",
+   "size": 52878,
+   "sha256": "1a7bb7f1672a257c0ab9041766925661ba8c0f227499cfcfbb8c72fe225cc15c"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_rail.wav.import",
+   "size": 496,
+   "sha256": "742dceb28537f6cc816824f0ff7714adab4078ead2cc21aee33fc70be93b2027"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_shotgun.wav",
+   "size": 40398,
+   "sha256": "d01a1936661ffd8dfdc443fc689183ba35c20743243f9fc144573948b450e887"
+  },
+  {
+   "path": "viewer/assets/sfx/fire_shotgun.wav.import",
+   "size": 504,
+   "sha256": "70a91b8943428eb3e2c7075015f3c12b2dc080b73c909ddc59661c652c13d6d3"
+  },
+  {
+   "path": "viewer/assets/sfx/hit_heavy.wav",
+   "size": 48078,
+   "sha256": "be6e7fd863bf22f02909c5993845280472cbb993c1cb737784e02a68d2e7d640"
+  },
+  {
+   "path": "viewer/assets/sfx/hit_heavy.wav.import",
+   "size": 495,
+   "sha256": "a3a90dbcc617c760d769cdf69169915c682d3b7eb6dc76afe7ff93aedcf5f004"
+  },
+  {
+   "path": "viewer/assets/sfx/hit_light.wav",
+   "size": 28878,
+   "sha256": "f2b421abc8b07342d2f4eb94c2934f1c01271ec6dcbf0da1e043f6b9569e09ce"
+  },
+  {
+   "path": "viewer/assets/sfx/hit_light.wav.import",
+   "size": 496,
+   "sha256": "fc8646a4f79ae51ec9b678acf037d343b3ccb7fd67ea0842f5991a1ddcc7be12"
+  },
+  {
+   "path": "viewer/assets/sfx/intro_deploy.wav",
+   "size": 65398,
+   "sha256": "679648be11d56b9686af0003222aa60fce19e522c00bab847736f0ee156c7395"
+  },
+  {
+   "path": "viewer/assets/sfx/intro_deploy.wav.import",
+   "size": 504,
+   "sha256": "e9f771eb091306eed62dd01f9e036c598f4474255a1b29da8287db5d97a39b3f"
+  },
+  {
+   "path": "viewer/assets/sfx/ko_explosion.wav",
+   "size": 110560,
+   "sha256": "fb5f2483dd65b615c94047f86d219edc0a47aaceda88c82452c58c734fae1667"
+  },
+  {
+   "path": "viewer/assets/sfx/ko_explosion.wav.import",
+   "size": 505,
+   "sha256": "d703c1e457c34fe265ee32c77e791cbc36d3cbbfbbbfb1992d7dfb0a11464955"
+  },
+  {
+   "path": "viewer/assets/sfx/land_thump.wav",
+   "size": 33678,
+   "sha256": "68f8b043e6524fa7d92be0a7eb45b60149515954e73808293b1795dac7835dd3"
+  },
+  {
+   "path": "viewer/assets/sfx/land_thump.wav.import",
+   "size": 499,
+   "sha256": "1315337764dbf32f100c46fad24ebe84fbeaae1ae32fd323a4e10d24536e1e0a"
+  },
+  {
+   "path": "viewer/assets/sfx/melee_charge.wav",
+   "size": 36558,
+   "sha256": "09172b89bef961e6d983bd9d8b7f23d8020f8f3388ef3cccbe44d0357b0d2d5a"
+  },
+  {
+   "path": "viewer/assets/sfx/melee_charge.wav.import",
+   "size": 505,
+   "sha256": "e88f97de937de5d8e43b52a30b52f1b47569948ab348fc033ff3c1fa8f86d322"
+  },
+  {
+   "path": "viewer/assets/sfx/phase_warp.wav",
+   "size": 40436,
+   "sha256": "01f1a6229ec6e3855188e8e64cd34c9c3411a0de504eaa52f4174674a2d33b61"
+  },
+  {
+   "path": "viewer/assets/sfx/phase_warp.wav.import",
+   "size": 499,
+   "sha256": "839ea0784bdd04a1d25c5b3e1c73c1da765234df2df1df826582f2f276cf5ec6"
+  },
+  {
+   "path": "viewer/assets/sfx/qb_boost.wav",
+   "size": 34638,
+   "sha256": "d030c3b44fb6a896198dffc793fc21cf873f8ee42b8825dfcc9d5b36495e4aa9"
+  },
+  {
+   "path": "viewer/assets/sfx/qb_boost.wav.import",
+   "size": 493,
+   "sha256": "d76891afd531d3db6780c98f1187c481d8fcf9940b335be442344cd938f97aa3"
+  },
+  {
+   "path": "viewer/assets/sfx/ricochet.wav",
+   "size": 30798,
+   "sha256": "9e3544d747d0cc563b211285e6c0fce02ea68ae0e4f51919726bb617d8b48268"
+  },
+  {
+   "path": "viewer/assets/sfx/ricochet.wav.import",
+   "size": 493,
+   "sha256": "51d1b5765b7d21bad51a49f69347deadbd0ca143322ee1e8401e59ff7bc67814"
+  },
+  {
+   "path": "viewer/assets/sfx/shield_block.wav",
+   "size": 36558,
+   "sha256": "4483bd9e972c02fd67bfd77b1958b7385e902e8d88eed5703b0c3fc1244f06c2"
+  },
+  {
+   "path": "viewer/assets/sfx/shield_block.wav.import",
+   "size": 504,
+   "sha256": "169a2964d39794da19a834be32301af2e32e0e27db52ab690e0a1da1cf551363"
+  },
+  {
+   "path": "viewer/assets/sfx/shield_break.wav",
+   "size": 57678,
+   "sha256": "5dc52f11c98270b0adb36fc9ef72979b52ef11c33ea414468930471f18512041"
+  },
+  {
+   "path": "viewer/assets/sfx/shield_break.wav.import",
+   "size": 505,
+   "sha256": "9477fd4d8e5bcb21d4d621f144a174ceef7f4ea5de4bd8455cdf9d43a379611b"
+  },
+  {
+   "path": "viewer/assets/sfx/stagger_alarm.wav",
+   "size": 36812,
+   "sha256": "aab5ea5a35b4bb41ebdd6601edc90428f0b80d5b935a9973da7a688c04a58a39"
+  },
+  {
+   "path": "viewer/assets/sfx/stagger_alarm.wav.import",
+   "size": 508,
+   "sha256": "b373f6013fb25348abb719c17ef068abc522229f387187454391aa09281ca68f"
+  },
+  {
+   "path": "viewer/assets/sfx/stagger_electric.wav",
+   "size": 69280,
+   "sha256": "085e2821fa732df66f22e1554e1028efd90bfb1057821c726265d1cfba0fce4d"
+  },
+  {
+   "path": "viewer/assets/sfx/stagger_electric.wav.import",
+   "size": 517,
+   "sha256": "731c738a5079acb63f4868e0783b18c71cbd12fcad2d203d9e3f42d06ac463d3"
+  },
+  {
+   "path": "viewer/assets/sfx/trigger_zap.wav",
+   "size": 33678,
+   "sha256": "08c262e3db5750596475d92352b7165b2ea4abc7352097e7db126b2c1bd3e6cf"
+  },
+  {
+   "path": "viewer/assets/sfx/trigger_zap.wav.import",
+   "size": 502,
+   "sha256": "cb2e13b876a09879768e8591305dd642d2f6cc1bb7c62d9dfbb86cc87d4f0d55"
+  },
+  {
+   "path": "viewer/assets/sfx/wave_collapse.wav",
+   "size": 100878,
+   "sha256": "3a47c04caa620f27a8e75e8f43f83efdb5d3ce559f5a0eb377717c5d5df344b9"
+  },
+  {
+   "path": "viewer/assets/sfx/wave_collapse.wav.import",
+   "size": 508,
+   "sha256": "5ddee1083d5827b9bea4244555a8a9c236272d7f9907150aa3de1d918718e852"
+  },
+  {
+   "path": "viewer/deck_bulkhead.gdshader",
+   "size": 3074,
+   "sha256": "1d1e45535a3edb0d86e4e86d6d5116cf0c6524868566054d7666825c4c977186"
+  },
+  {
+   "path": "viewer/deck_bulkhead.gdshader.uid",
+   "size": 20,
+   "sha256": "484f3558728f29631cc6eaa99e2fc39de12da8e98120ea78820c980f6bafeeea"
+  },
+  {
+   "path": "viewer/deck_plates.gdshader",
+   "size": 7967,
+   "sha256": "ed94e6fa6fb13e64193df4d48a4b6fb536a032b0e304a2ad2d8163466c40edc5"
+  },
+  {
+   "path": "viewer/deck_plates.gdshader.uid",
+   "size": 20,
+   "sha256": "5995db1b6dd1eff04d4868218aedd015578dbbc4517cf978e73ece000921ffb6"
+  },
+  {
+   "path": "viewer/focus_holo.gdshader",
+   "size": 1891,
+   "sha256": "fc278e3c9184703a25db5bc3dc52653c5a9f7332bf547fbf97bcd708eef9159c"
+  },
+  {
+   "path": "viewer/fog_volume.gdshader",
+   "size": 2978,
+   "sha256": "cffd851f1b28f42cdb68ae40d31d900b2bc97fc3b6d9d752543ea82f4487b72b"
+  },
+  {
+   "path": "viewer/m1_replay.gd",
+   "size": 14734,
+   "sha256": "6ab1c463d03ae880736ff39d485f802affd3ba1b62cf828ab5daeea4f82da2f5"
+  },
+  {
+   "path": "viewer/m1_replay.gd.uid",
+   "size": 19,
+   "sha256": "14a68756a330364c171241cfb191590e27375223a6472ca7d9dcb19c85da1a77"
+  },
+  {
+   "path": "viewer/m1_view.gd",
+   "size": 56522,
+   "sha256": "6803eea20222f660f2313b29b81724e90301ed81b3dcf4a91e720cb52cc238aa"
+  },
+  {
+   "path": "viewer/m1_view.gd.uid",
+   "size": 20,
+   "sha256": "13367d00208202ff947c867ec29f28d0f0a37a3fd9519619a92a133cb345bc53"
+  },
+  {
+   "path": "viewer/m4_arena_env.gd",
+   "size": 32350,
+   "sha256": "1ea08cbfde913d093640807b87dfca0e3beed2f640561636648c3e2578ebbf96"
+  },
+  {
+   "path": "viewer/m4_arena_env.gd.uid",
+   "size": 20,
+   "sha256": "52bf4cc338390ac269eee3ff2f81676d4d7bb90ba37a999fd2de7c2baa933125"
+  },
+  {
+   "path": "viewer/m4_broadcast.gd",
+   "size": 27541,
+   "sha256": "0bece57f3b3d0aaa68ed83264c0b5e373835d04837e1c0320a0329b485aa412b"
+  },
+  {
+   "path": "viewer/m4_broadcast.gd.uid",
+   "size": 20,
+   "sha256": "e8b585c1aff57df936032f55f3804bd2cc661bab820cb59c27e4309b554f238c"
+  },
+  {
+   "path": "viewer/m4_mech_rig.gd",
+   "size": 52905,
+   "sha256": "a427eb86ff32b55b5c9e09337b3ee8dd148f28cc7c99263e0fe390ea1b1d7e0e"
+  },
+  {
+   "path": "viewer/m4_mech_rig.gd.uid",
+   "size": 19,
+   "sha256": "77b544bfc30154379da6c1757a2996bef24f73ae0a04893c48d4d57ec5a9e62b"
+  },
+  {
+   "path": "viewer/m4_pilot_armor.gd",
+   "size": 14378,
+   "sha256": "0667ca0ae9c327e89727435be91561b909e460a2ee3da72708c9b8badfdc3471"
+  },
+  {
+   "path": "viewer/m4_pilot_armor.gd.uid",
+   "size": 19,
+   "sha256": "f35348a0ed3e7b0657575a5ec756d45d274d6694c4f63029135721ad4dfebad3"
+  },
+  {
+   "path": "viewer/m4_pilot_badge.gd",
+   "size": 799,
+   "sha256": "ca08832bed846dfd6884a04c8d1adebd39c9e52fc7f3ed67a041fd548bd2e156"
+  },
+  {
+   "path": "viewer/m4_pilot_badge.gd.uid",
+   "size": 20,
+   "sha256": "83b01bca3e776dec5d7f6bf717c8978d706680f456cb658bc3a8e3798e17718f"
+  },
+  {
+   "path": "viewer/m4_pilot_liveries.gd",
+   "size": 1000,
+   "sha256": "a5ae0e53d00f76e1ebc7a097cf590c41b87ad6d6519ddcc2149bc537503672fe"
+  },
+  {
+   "path": "viewer/m4_pilot_liveries.gd.uid",
+   "size": 20,
+   "sha256": "023b350ac2e4c19e486a658910662725af13804f96e2018771040ace8fdcef0a"
+  },
+  {
+   "path": "viewer/m4_timeline.gd",
+   "size": 33139,
+   "sha256": "c2b208841ecaacc8fffa262a341a6fc4dd05df89b21c5689df168c41fdf7f6db"
+  },
+  {
+   "path": "viewer/m4_timeline.gd.uid",
+   "size": 20,
+   "sha256": "17aa633ed7b36506b1221f44d5d77aee9cf67855a7a51f5ae234558e93c21d69"
+  },
+  {
+   "path": "viewer/m4_view3d.gd",
+   "size": 29681,
+   "sha256": "3827018a91c7db568ef9402b80c920f9710d4c90e6dc36e88520d3077fba3940"
+  },
+  {
+   "path": "viewer/m4_view3d.gd.uid",
+   "size": 20,
+   "sha256": "7ae0cce917f3bf4eddaa5b938be00fe67784dea64397277025c9783d28205560"
+  },
+  {
+   "path": "viewer/main.tscn",
+   "size": 153,
+   "sha256": "fd316e7809e2a1ad5f094f7f47f1f8fe1d92e2fc32cca590c13dadd282fdacdc"
+  },
+  {
+   "path": "viewer/mech_cel.gdshader",
+   "size": 2346,
+   "sha256": "a01d9fc8afc6720ff02aa03caba3c6ba74fa2d7920b5f438e116570c886ad682"
+  },
+  {
+   "path": "viewer/mech_cel.gdshader.uid",
+   "size": 20,
+   "sha256": "e200af6130349c42e12fc6f24fee5529e279c4a286f74633da3f0a5fd318a9ea"
+  },
+  {
+   "path": "viewer/mech_contact.gdshader",
+   "size": 742,
+   "sha256": "6df59bc907f56a830eeb94a56cad7ae41beac080ada9a4db59c5d8d6ba85248b"
+  },
+  {
+   "path": "viewer/mech_contact.gdshader.uid",
+   "size": 20,
+   "sha256": "6aa4656be833c05ed970eb9a42adfc456b6cf20409351371cb5b47108eb78fa5"
+  },
+  {
+   "path": "viewer/mech_guard.gdshader",
+   "size": 1306,
+   "sha256": "260a686661684e95a2f85267f9b42f4945ff558edb50076a116dedf9d11142d4"
+  },
+  {
+   "path": "viewer/mech_guard.gdshader.uid",
+   "size": 20,
+   "sha256": "ffbacca8e27f43d611de809621dc10fe1c32d55f97d9b6557804d1dfe152399f"
+  },
+  {
+   "path": "viewer/mech_ink.gdshader",
+   "size": 1061,
+   "sha256": "fe8729546851aca198e7f89b67671e1468ec9c70b3fa481b1decf4fac51ff3da"
+  },
+  {
+   "path": "viewer/mech_ink.gdshader.uid",
+   "size": 20,
+   "sha256": "6094a4bfe78e2102b757f47c8e385b48144c5748805bf2ac98146ad8ced0661e"
+  },
+  {
+   "path": "viewer/mech_pilot_badge.gdshader",
+   "size": 1520,
+   "sha256": "ca482b0f224f185a461c12b2d0b87bc51c19aa0bf03614fefecc5053a9716e24"
+  },
+  {
+   "path": "viewer/mech_pilot_badge.gdshader.uid",
+   "size": 19,
+   "sha256": "1b0ea1ed9566d4b75b503bda046fade7b526edc93041adceb6c58ddff8b5974a"
+  },
+  {
+   "path": "viewer/orbital_facade.gdshader",
+   "size": 2103,
+   "sha256": "142c33ace591ba76e928d125e6348255ceeea895a5f252bd00c68afdd7aafbfc"
+  },
+  {
+   "path": "viewer/orbital_facade.gdshader.uid",
+   "size": 20,
+   "sha256": "6a32feea113732472abcb2eee0e6f199bfd13f44b59e3046fd9c12ae394c53cd"
+  },
+  {
+   "path": "viewer/orbital_sky.gdshader",
+   "size": 1798,
+   "sha256": "ac03e0bf70a41a5b073f43b3f84d02d074b39e7d2eb7f7c2bc1cfccf37a82e9c"
+  },
+  {
+   "path": "viewer/orbital_sky.gdshader.uid",
+   "size": 19,
+   "sha256": "8fe45d0ad84b570b85ff08083b0b832ae2cfad2a6bac73ccae57cd34d8b1847c"
+  },
+  {
+   "path": "viewer/project.godot",
+   "size": 564,
+   "sha256": "d567697e4a165dd51d93a456994d0bf1677db99b513548b5143313155fad2625"
+  },
+  {
+   "path": "viewer/viewer.gd",
+   "size": 10894,
+   "sha256": "f27bd656df772f12a2a1cccd181784cba560e69669c763610e56bb094d4c614d"
+  },
+  {
+   "path": "viewer/viewer.gd.uid",
+   "size": 19,
+   "sha256": "d82d58c0b0f8a794a79e7c3b1255a071b0fbdfc12531422d137d3d82fb9d7ef4"
+  }
+ ]
+}

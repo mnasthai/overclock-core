@@ -1,0 +1,19 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "neon-pre-v3",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_frame", "id": "HEAVY_FRAME"},
+    {"op": "buy_booster", "id": "QUICK_BOOSTER"},
+    {"op": "buy_chip", "id": "CQC_CHIP"},
+    {"op": "buy_os", "id": "FIRE_CONTROL"},
+    {"op": "buy_os", "id": "OVERCHARGE_CORE"},
+    {"op": "buy_module", "id": "RAIL_BEAM"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "DRONE_POD"}
+  ],
+  "new_pipeline": ["RAIL_BEAM", "MISSILE", "DRONE_POD"],
+  "commentary": "重型机架(250AP/抗冲击抗击退)+快速推进(两段微调避弹)+局部聚焦芯+火控调度+高压超频核(+10%全伤)，精炼三槽高效循环(激光穿盾狙击、追踪导弹压制、炮台控场)，总花费200 CR并结转40 CR至下半场。"
+}

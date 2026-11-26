@@ -1,0 +1,10 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-v1",
+  "op": "submit_loadout",
+  "actions": [],
+  "new_pipeline": ["PULSE_RIFLE", "EMPTY", "EMPTY"],
+  "commentary": "用默认轻机、快速推进、局部聚焦芯和免费脉冲弹跑通接口。"
+}

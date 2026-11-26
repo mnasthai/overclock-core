@@ -1,0 +1,13 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-v2",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_module", "id": "PULSE_RIFLE"},
+    {"op": "buy_module", "id": "MISSILE"}
+  ],
+  "new_pipeline": ["PULSE_RIFLE", "PULSE_RIFLE", "MISSILE"],
+  "commentary": "轻机快速贴近：双脉冲中距离消耗，追踪导弹打冲击制造失衡，再用光刃近身斩杀。"
+}

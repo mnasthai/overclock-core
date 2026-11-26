@@ -1,0 +1,23 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-kimi-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "kimi",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_os", "id": "OVERCHARGE_CORE"},
+    {"op": "buy_module", "id": "RAIL_BEAM"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "DRONE_POD"}
+  ],
+  "new_pipeline": [
+    "RAIL_BEAM",
+    "MISSILE",
+    "DRONE_POD",
+    "EMPTY",
+    "EMPTY"
+  ],
+  "commentary": "上半场对 neon/carbon 的激光+导弹体系合计 8 胜 62 负，脉冲 4 伤换不过激光 19 伤。改用激光主炮+追踪导弹+炮台的冠军框架，过载核心补激光单发伤害；重甲、快速推进、局部聚焦芯和光刃保留，机动与撤离逻辑不变。护栏替代方案镜像对照 2/4，劣于过载版 3/4，退回过载。"
+}

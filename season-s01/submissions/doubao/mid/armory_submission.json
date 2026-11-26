@@ -1,0 +1,19 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-doubao-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "doubao",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_frame", "id": "HEAVY_FRAME"},
+    {"op": "expand_slots"},
+    {"op": "buy_module", "id": "BAZOOKA"},
+    {"op": "buy_module", "id": "HIGH_IMPACT"},
+    {"op": "buy_module", "id": "RAIL_BEAM"},
+    {"op": "buy_os", "id": "FIRE_CONTROL"}
+  ],
+  "new_pipeline": ["BAZOOKA", "HIGH_IMPACT", "RAIL_BEAM", "MISSILE"],
+  "commentary": "换重机扛冲击，重炮高冲击组制造失衡、激光即时穿盾、导弹追踪，火控调度多组衔接。"
+}

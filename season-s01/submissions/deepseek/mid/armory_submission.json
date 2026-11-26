@@ -1,0 +1,17 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-deepseek-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "deepseek",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "expand_slots"}
+  ],
+  "new_pipeline": ["RAIL_BEAM", "MISSILE", "MISSILE", "MISSILE"],
+  "commentary": "轻机保留上半场的机动，激光留作 18 点爆发，三组追踪导弹补上 449 步只削 146 装甲的低命中；190 CR，余 1080。"
+}

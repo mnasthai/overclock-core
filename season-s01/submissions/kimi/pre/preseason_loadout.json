@@ -1,0 +1,18 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-v2",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_frame", "id": "HEAVY_FRAME"},
+    {"op": "buy_chip", "id": "CQC_CHIP"},
+    {"op": "buy_os", "id": "FIRE_CONTROL"},
+    {"op": "expand_slots"},
+    {"op": "expand_slots"},
+    {"op": "buy_module", "id": "PULSE_RIFLE"},
+    {"op": "buy_module", "id": "PULSE_RIFLE"}
+  ],
+  "new_pipeline": ["PULSE_RIFLE", "EMPTY", "PULSE_RIFLE", "EMPTY", "PULSE_RIFLE"],
+  "commentary": "重型机架提高混战容错，三组独立脉冲弹保持连续输出；240 CR 全部投入五槽与两枚额外脉冲弹。"
+}

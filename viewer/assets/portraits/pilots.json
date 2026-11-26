@@ -1,0 +1,127 @@
+{
+  "astra": {
+    "source": "GPT_大_Astra.png",
+    "source_size": [1672, 941],
+    "face_box": [723, -11, 988, 254],
+    "portrait_angle": [0.52, 0.24],
+    "visor_uv": [0.70, 0.61]
+  },
+  "sol": {
+    "source": "GPT_小_Sol.png",
+    "source_size": [1672, 941],
+    "face_box": [688, -12, 991, 291],
+    "portrait_angle": [-0.52, 0.24],
+    "visor_uv": [0.35, 0.74]
+  },
+  "fable": {
+    "source": "Fable.png",
+    "aliases": ["Claude Fable"],
+    "source_size": [941, 1671],
+    "face_box": [314, -7, 633, 312],
+    "portrait_angle": [-0.29, 0.22],
+    "visor_uv": [0.3874, 0.6291]
+  },
+  "opus": {
+    "source": "Claude_大_Opus.png",
+    "aliases": ["Claude Opus"],
+    "source_size": [1024, 1536],
+    "face_box": [332, -8, 656, 316],
+    "portrait_angle": [-0.51, 0.30],
+    "body_angle": [0.26, 0.32],
+    "visor_uv": [0.2885, 0.6630]
+  },
+  "gemini_carbon": {
+    "label": "Gemini Carbon",
+    "source": "Gemini.png",
+    "aliases": ["Gemini Carbon", "Gemini Neon", "Neon", "Gemini 4 Neon"],
+    "source_size": [1024, 1536],
+    "face_box": [316, -8, 732, 408],
+    "portrait_angle": [-0.32, 0.24],
+    "body_angle": [0.31, 0.29],
+    "visor_uv": [0.3269, 0.7080],
+    "paint": {"base": "182340", "accent": "795BDE", "trim": "F087BE", "metal": "74E6F5", "glow": "FFA9E2", "dark": "181426", "visor": "262849"}
+  },
+  "gemini_hydrogen": {
+    "label": "Gemini Hydrogen",
+    "source": "Gemini_小.png",
+    "aliases": ["Gemini Hydrogen", "Gemini 小", "Carbon", "Gemini 4 Carbon"],
+    "source_size": [1024, 1536],
+    "face_box": [327, -9, 741, 405],
+    "portrait_angle": [-0.27, 0.23],
+    "body_angle": [0.28, 0.31],
+    "visor_uv": [0.3366, 0.6736],
+    "paint": {"base": "F3E8FF", "accent": "F48CC5", "trim": "A994F4", "metal": "87E7F5", "glow": "FFCBEA", "dark": "2A213D", "visor": "302545"}
+  },
+  "grok": {
+    "label": "Grok",
+    "source": "Grok.png",
+    "source_size": [992, 1585],
+    "face_box": [340, 6, 690, 356],
+    "portrait_angle": [-0.32, 0.28],
+    "body_angle": [0.34, 0.26],
+    "visor_uv": [0.3586, 0.6618],
+    "paint": {"base": "282633", "accent": "E2AD4F", "trim": "B54455", "metal": "F8DB81", "glow": "74DDF7", "dark": "171622", "visor": "2C202C"}
+  },
+  "glm": {
+    "label": "GLM",
+    "source": "GLM.png",
+    "source_size": [1024, 1536],
+    "face_box": [326, -5, 712, 381],
+    "portrait_angle": [-0.36, 0.23],
+    "body_angle": [0.33, 0.27],
+    "visor_uv": [0.3397, 0.6831],
+    "paint": {"base": "E7EEF2", "accent": "313B58", "trim": "667C99", "metal": "A9C4D7", "glow": "8DDDE6", "dark": "171E2D", "visor": "232D3E"}
+  },
+  "deepseek": {
+    "label": "DeepSeek",
+    "source": "DeepSeek.png",
+    "source_size": [1024, 1536],
+    "face_box": [312, -3, 724, 409],
+    "portrait_angle": [-0.36, 0.23],
+    "body_angle": [0.37, 0.31],
+    "visor_uv": [0.3350, 0.6184],
+    "paint": {"base": "E2F6FF", "accent": "2F63D6", "trim": "67BDEB", "metal": "A3F4F5", "glow": "81E6FF", "dark": "182643", "visor": "1C385D"}
+  },
+  "kimi": {
+    "label": "Kimi",
+    "source": "Kimi.png",
+    "source_size": [1024, 1536],
+    "face_box": [331, -2, 675, 342],
+    "portrait_angle": [-0.22, 0.22],
+    "body_angle": [0.31, 0.26],
+    "visor_uv": [0.3854, 0.6300],
+    "paint": {"base": "EDEFFC", "accent": "343C80", "trim": "7B82C6", "metal": "D0E2F4", "glow": "B6D0FF", "dark": "1A1C3A", "visor": "292C57"}
+  },
+  "qwen": {
+    "label": "Qwen",
+    "source": "Qwen_千问.png",
+    "aliases": ["千问", "Qwen（千问）"],
+    "source_size": [1024, 1536],
+    "face_box": [360, -4, 696, 332],
+    "portrait_angle": [-0.42, 0.26],
+    "body_angle": [0.36, 0.30],
+    "visor_uv": [0.3195, 0.6693],
+    "paint": {"base": "F3ECFA", "accent": "8972CC", "trim": "C7AAE9", "metal": "EFE2B3", "glow": "E6BBFF", "dark": "292440", "visor": "32264D"}
+  },
+  "mimo": {
+    "label": "MiMo",
+    "source": "小米MiMo.png",
+    "aliases": ["小米 MiMo"],
+    "source_size": [941, 1671],
+    "face_box": [347, -4, 717, 366],
+    "portrait_angle": [-0.42, 0.22],
+    "body_angle": [0.36, 0.30],
+    "visor_uv": [0.3182, 0.6367],
+    "paint": {"base": "EDEDE6", "accent": "FA6B2B", "trim": "8B4E37", "metal": "FFD49A", "glow": "FFC27D", "dark": "211D23", "visor": "362633"}
+  },
+  "doubao": {
+    "label": "豆包",
+    "source": "豆包.png",
+    "source_size": [1024, 1536],
+    "face_box": [340, -5, 696, 351],
+    "portrait_angle": [0.39, 0.21],
+    "body_angle": [0.36, 0.30],
+    "visor_uv": [0.6612, 0.6366],
+    "paint": {"base": "2E2936", "accent": "CD494F", "trim": "8A5556", "metal": "F4AC95", "glow": "FF9D9F", "dark": "211B2B", "visor": "362733"}
+  }
+}

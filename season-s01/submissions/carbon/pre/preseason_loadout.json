@@ -1,0 +1,19 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "carbon-pre-v3",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_frame", "id": "HEAVY_FRAME"},
+    {"op": "buy_booster", "id": "QUICK_BOOSTER"},
+    {"op": "buy_chip", "id": "CQC_CHIP"},
+    {"op": "buy_os", "id": "FIRE_CONTROL"},
+    {"op": "buy_os", "id": "OVERCHARGE_CORE"},
+    {"op": "buy_module", "id": "RAIL_BEAM"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"}
+  ],
+  "new_pipeline": ["RAIL_BEAM", "MISSILE", "MISSILE"],
+  "commentary": "重型机架250装甲配合快速推进与局部聚焦芯，搭载火控调度与高压超频核，以穿盾激光与双独立追踪导弹形成13至14米全射程高频压制与混战收割，结余40CR转入中场。"
+}

@@ -1,0 +1,38 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-sol-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "sol",
+  "op": "submit_loadout",
+  "actions": [
+    {
+      "op": "buy_os",
+      "id": "KV_COMPRESS"
+    },
+    {
+      "op": "expand_slots"
+    },
+    {
+      "op": "buy_module",
+      "id": "DRONE_POD"
+    },
+    {
+      "op": "buy_module",
+      "id": "HIGH_VEL"
+    },
+    {
+      "op": "buy_module",
+      "id": "MISSILE"
+    }
+  ],
+  "new_pipeline": [
+    "DRONE_POD",
+    "MISSILE",
+    "HIGH_VEL",
+    "RAIL_BEAM",
+    "MISSILE"
+  ],
+  "commentary": "抵岸 B5。炮台持续施压，加速导弹与普通导弹允许移动中开火。按来弹、激光蓄力和脚下地板决定何时停住打激光。"
+}

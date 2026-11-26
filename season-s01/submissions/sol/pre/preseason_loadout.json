@@ -1,0 +1,51 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-sol-dian-a6",
+  "op": "submit_loadout",
+  "actions": [
+    {
+      "op": "buy_frame",
+      "id": "HEAVY_FRAME"
+    },
+    {
+      "op": "buy_booster",
+      "id": "QUICK_BOOSTER"
+    },
+    {
+      "op": "buy_chip",
+      "id": "CQC_CHIP"
+    },
+    {
+      "op": "buy_os",
+      "id": "FIRE_CONTROL"
+    },
+    {
+      "op": "expand_slots"
+    },
+    {
+      "op": "buy_module",
+      "id": "BAZOOKA"
+    },
+    {
+      "op": "buy_module",
+      "id": "HIGH_IMPACT"
+    },
+    {
+      "op": "buy_module",
+      "id": "RAIL_BEAM"
+    },
+    {
+      "op": "buy_module",
+      "id": "MISSILE"
+    }
+  ],
+  "new_pipeline": [
+    "BAZOOKA",
+    "HIGH_IMPACT",
+    "RAIL_BEAM",
+    "MISSILE"
+  ],
+  "commentary": "《抵岸》用重型机架保住注意力与脚下地板。开阔角度打激光，安全炮道内打高冲击重炮逼退，导弹用于短间隔补压。"
+}

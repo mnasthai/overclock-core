@@ -1,0 +1,17 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "preseason_armory",
+  "round": 1,
+  "request_id": "pre-v2",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_os", "id": "FIRE_CONTROL"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "SHOTGUN_PELLET"},
+    {"op": "buy_module", "id": "SHOTGUN_PELLET"},
+    {"op": "expand_slots"}
+  ],
+  "new_pipeline": ["MISSILE", "MISSILE", "SHOTGUN_PELLET", "SHOTGUN_PELLET"],
+  "commentary": "双导弹远距跟踪压制，双霰弹近身斩杀；火控调度OS在远距放弃余组立即回装，保持导弹循环。"
+}

@@ -1,0 +1,41 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-astra-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "astra",
+  "op": "submit_loadout",
+  "actions": [
+    {
+      "op": "expand_slots"
+    },
+    {
+      "op": "expand_slots"
+    },
+    {
+      "op": "buy_module",
+      "id": "RAIL_BEAM"
+    },
+    {
+      "op": "buy_module",
+      "id": "RAIL_BEAM"
+    },
+    {
+      "op": "buy_module",
+      "id": "MISSILE"
+    },
+    {
+      "op": "buy_module",
+      "id": "DRONE_POD"
+    }
+  ],
+  "new_pipeline": [
+    "RAIL_BEAM",
+    "RAIL_BEAM",
+    "MISSILE",
+    "MISSILE",
+    "DRONE_POD"
+  ],
+  "commentary": "余量·回声：双激光锁定采样位置，双导弹维持移动火力，炮台在近中距离持续施压。重机先选有退路的地板，再伺机反击。"
+}

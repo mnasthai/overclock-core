@@ -1,0 +1,25 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-carbon-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "carbon",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "buy_melee", "id": "LASER_WHIP"},
+    {"op": "buy_os", "id": "KV_COMPRESS"},
+    {"op": "expand_slots"},
+    {"op": "expand_slots"},
+    {"op": "buy_module", "id": "DRONE_POD"},
+    {"op": "buy_module", "id": "RAIL_BEAM"}
+  ],
+  "new_pipeline": [
+    "DRONE_POD",
+    "RAIL_BEAM",
+    "RAIL_BEAM",
+    "MISSILE",
+    "MISSILE"
+  ],
+  "commentary": "针对上半场对Neon失衡6次及对Astra被高冲重炮击退落坑复盘：卸除超频核20%受冲惩罚改换KV缓存压缩，换装神经长鞭清弹拆无人机，扩至5槽构建首槽无人机+双穿盾激光+双追踪导弹体系。"
+}

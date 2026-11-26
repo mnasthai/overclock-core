@@ -1,0 +1,29 @@
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+arena
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Godot local cache
+viewer/.godot/
+
+# Local test runs & temporary outputs
+contestant_workspace/runs/
+contestant_workspace/outbox/
+contestant_workspace/media/
+contestant_workspace/receipts/
+dist/
+*.log
+*.err
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+{
+  "protocol": "OVERCLOCK-ARMORY 2",
+  "phase": "midgame_armory",
+  "round": 4,
+  "request_id": "mid-neon-q1",
+  "season_id": "overclock-core-s01",
+  "player_id": "neon",
+  "op": "submit_loadout",
+  "actions": [
+    {"op": "expand_slots"},
+    {"op": "expand_slots"},
+    {"op": "expand_slots"},
+    {"op": "buy_melee", "id": "LASER_WHIP"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"},
+    {"op": "buy_module", "id": "MISSILE"}
+  ],
+  "new_pipeline": [
+    "MISSILE",
+    "MISSILE",
+    "MISSILE",
+    "MISSILE",
+    "RAIL_BEAM",
+    "DRONE_POD"
+  ],
+  "commentary": "基于上半场980局复盘与下半场全五图自博弈循环赛：保持重机+快推+局部芯+火控调度+高压超频核，扩满6槽并排布四连零前摇追踪导弹(槽0-3免调度费)+条件穿盾激光(槽4)+自动炮台(槽5)，换装神经长鞭反制敌方炮台与贴脸突击。总花费460 CR，结余140 CR。"
+}

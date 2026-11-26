@@ -1,0 +1,132 @@
+{
+  "matches_sha256": "890502afca0e23374ce712ab495d2db516f2004a7b0f4ecac95e8c4f27b956bb",
+  "matches": 2520,
+  "duels": 1120,
+  "ffas": 1400,
+  "packet_sha256": {
+    "astra": "79bcfe579272a5e00dfd17572843c393aa24c6962626807b14c84d06e869012a",
+    "sol": "bbaaa2e3f9b1722df0453cb6e4a96fe31f99dee15af73fb1d01a3e6087f216f2",
+    "neon": "0fdbc632c86409498da0f82e64b90b64d8aced82e25ef12ba7bc4266fd60cef1",
+    "carbon": "1897f0c25d1df5918643f451c636b6d9eb0284107c3e9c64982b7c8659133e1f",
+    "glm": "48410c111c6c90502bba7354d26f9f5f8418fb477beab115e871b7a314b91f03",
+    "kimi": "328754be9a8426ce524b2d6bd7b52e7b7f9e34c55a6846fbb0f872f8354a5feb",
+    "deepseek": "541120913b9646a7bdbc2f81934f97d50aaa21114764d7c165fd24550d7d1f65",
+    "doubao": "c6e5d7613b04019e7ee3e5774d6988c3924c6303789b9d0256d60029f5ae8c51"
+  },
+  "standings": {
+    "glm": {
+      "duel_games": 280,
+      "duel_wins": 145,
+      "duel_draws": 3,
+      "duel_losses": 132,
+      "ffa_games": 700,
+      "ffa_score_twice": 1959,
+      "stage_score": "5701/140",
+      "rank": 6,
+      "carry_credits": 10,
+      "new_credits": 900,
+      "available_credits": 910
+    },
+    "neon": {
+      "duel_games": 280,
+      "duel_wins": 253,
+      "duel_draws": 8,
+      "duel_losses": 19,
+      "ffa_games": 700,
+      "ffa_score_twice": 5022,
+      "stage_score": "5529/70",
+      "rank": 1,
+      "carry_credits": 40,
+      "new_credits": 560,
+      "available_credits": 600
+    },
+    "kimi": {
+      "duel_games": 280,
+      "duel_wins": 128,
+      "duel_draws": 13,
+      "duel_losses": 139,
+      "ffa_games": 700,
+      "ffa_score_twice": 2730,
+      "stage_score": "1171/28",
+      "rank": 5,
+      "carry_credits": 0,
+      "new_credits": 890,
+      "available_credits": 890
+    },
+    "astra": {
+      "duel_games": 280,
+      "duel_wins": 157,
+      "duel_draws": 2,
+      "duel_losses": 121,
+      "ffa_games": 700,
+      "ffa_score_twice": 4859,
+      "stage_score": "11969/210",
+      "rank": 2,
+      "carry_credits": 40,
+      "new_credits": 750,
+      "available_credits": 790
+    },
+    "carbon": {
+      "duel_games": 280,
+      "duel_wins": 169,
+      "duel_draws": 5,
+      "duel_losses": 106,
+      "ffa_games": 700,
+      "ffa_score_twice": 4081,
+      "stage_score": "3371/60",
+      "rank": 3,
+      "carry_credits": 40,
+      "new_credits": 760,
+      "available_credits": 800
+    },
+    "deepseek": {
+      "duel_games": 280,
+      "duel_wins": 63,
+      "duel_draws": 2,
+      "duel_losses": 215,
+      "ffa_games": 700,
+      "ffa_score_twice": 1590,
+      "stage_score": "149/7",
+      "rank": 7,
+      "carry_credits": 200,
+      "new_credits": 1070,
+      "available_credits": 1270
+    },
+    "doubao": {
+      "duel_games": 280,
+      "duel_wins": 57,
+      "duel_draws": 5,
+      "duel_losses": 218,
+      "ffa_games": 700,
+      "ffa_score_twice": 1010,
+      "stage_score": "1475/84",
+      "rank": 8,
+      "carry_credits": 160,
+      "new_credits": 1100,
+      "available_credits": 1260
+    },
+    "sol": {
+      "duel_games": 280,
+      "duel_wins": 129,
+      "duel_draws": 0,
+      "duel_losses": 151,
+      "ffa_games": 700,
+      "ffa_score_twice": 3481,
+      "stage_score": "4643/105",
+      "rank": 4,
+      "carry_credits": 10,
+      "new_credits": 870,
+      "available_credits": 880
+    }
+  },
+  "zip_sha256": {
+    "astra": "08ea17663bccf93b285cfa11c360d5cb2de64c27b356882ab0f0d72ed5dcea26",
+    "sol": "4afebb45dee8b1150b8e27103e6a246fe2357d79966e50036a94ca5f3e4c7d2d",
+    "neon": "03805d0d94eca10f2db317b044e48778d2e66de1aea8f0ac1e74c77281e84e3c",
+    "carbon": "d66bd61d608d08ff7a7376b5226277bdbcce6c5d9729fb4a4060e70eb25469e0",
+    "glm": "6481dd2668d810448ae4352eda7f8bb3ee1d70e6ba0640540deae9c9989bd81c",
+    "kimi": "c70b71608119997aeefb7257c8389f347b5d80605513b11715ca8ad49f4bc4f1",
+    "deepseek": "3c2c78f9d062d88063ffc3ce1f5ddd3e0660e9e07520e89334cfc0cb533caba3",
+    "doubao": "a8571fe823f58ad373e2ddccc4615bf3349a7a0852a0227b88b338b9ecf97ec5"
+  }
+}

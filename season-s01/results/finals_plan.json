@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "season_id": "overclock-core-s01",
+  "seed_base": 3205792419,
+  "max_steps": 1200,
+  "first_half_plan_sha256": "93f85207d75a4c9646ce9f4b66422ecd05984a4b79d8b01451168801403c6bd5",
+  "first_half_matches_sha256": "890502afca0e23374ce712ab495d2db516f2004a7b0f4ecac95e8c4f27b956bb",
+  "first_half_summary_sha256": "5f7e6f8ac995f90755073f46f911789d7310e221433579b188d836fbcc9eaba0",
+  "authority_sha256": "29bc7f45a783661f769cfbeed18243ea14ea6417a8998ad4b00d25afbcdfa306",
+  "referee_sha256": "c04a596a4d6b8d1b429daaad36bea7e9c3be797388e2b482faaf3b2c5a7b25d5",
+  "maps": {
+    "arena_01_deck": "26393864e21f82316b5dd403266188e195b73479797132e6f8273e3073dcf382",
+    "arena_02_abyss_deck": "29924e8a6013e9424fb0e9a8e2a00dd1a738dacc29a9508b95e8019da53b5fe8",
+    "arena_03_radar_fog": "82883b016ef1d57931fb0a7ff25db122edbda0b31a3dd9adcdd6aae798811a0f",
+    "arena_04_broken_ring": "3236a6645ad833fb7b989b155000a193f600e66cdb6379a5c3dc879e338c9daf",
+    "arena_05_cross_bunker": "33db519896ed537bd38e995c8ad274c8584fe207ab326be9a528743a632214b3",
+    "arena_06_meltdown_pit": "389ec4af18055f9581e9853fea92b88d99b3f68656b6737d69cb2e319c27358d"
+  },
+  "ranking_maps": [
+    "arena_01_deck",
+    "arena_02_abyss_deck",
+    "arena_03_radar_fog",
+    "arena_04_broken_ring",
+    "arena_05_cross_bunker"
+  ],
+  "knockout_maps": [
+    "arena_02_abyss_deck",
+    "arena_03_radar_fog",
+    "arena_06_meltdown_pit"
+  ],
+  "seats": [
+    "astra",
+    "sol",
+    "neon",
+    "carbon",
+    "glm",
+    "kimi",
+    "deepseek",
+    "doubao"
+  ]
+}
